@@ -1,0 +1,2725 @@
+[
+  {
+    "title": "About",
+    "url": "https://www.aerostratospheric.com/about.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "About Aerostratospheric — Aerostratospheric Inc, an Illinois not-for-profit corporation. Open atmospheric data from near-space, NASA GLOBE participant, SBA member.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Aerostratospheric Contact Us & Tech Support",
+    "url": "https://www.aerostratospheric.com/contact/",
+    "date": "2026-12-30",
+    "category": "Support",
+    "description": "Aerostratospheric Contact Us & Tech Support Aerostratospheric.com Help Desk Aerostratospheric Contact Us & Tech Support Hello, how can we help? Suggested knowledgebase articles…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "xPlorer Data Hub",
+    "url": "https://www.aerostratospheric.com/explorer.html",
+    "date": "2026-12-29",
+    "category": "Data",
+    "description": "Personal atmospheric data dashboard — graphs, datasets, achievements, leaderboard.",
+    "hubs": [
+      "data"
+    ]
+  },
+  {
+    "title": "FAQ",
+    "url": "https://www.aerostratospheric.com/faq.html",
+    "date": "2026-12-29",
+    "category": "Support",
+    "description": "Frequently asked questions about Aerostratospheric, high-altitude balloons, X2Griffon, FAA Part 101, tracking, recovery, and open atmospheric data.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "High-Altitude Balloon Flights: Past & Upcoming",
+    "url": "https://www.aerostratospheric.com/flights.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Explore Aerostratospheric high-altitude balloon flights to the stratosphere: science missions, altitudes, NOTAMs, open data, and upcoming flights.",
+    "hubs": [
+      "space",
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Layers of the Atmosphere Explained: Troposphere to Near Space",
+    "url": "https://www.aerostratospheric.com/layers-of-the-atmosphere-explained.html",
+    "date": "2026-12-29",
+    "category": "Research",
+    "description": "Layers of the atmosphere explained in plain English: the troposphere, stratosphere, mesosphere and beyond, and which layers high-altitude balloons reach.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Our Locations",
+    "url": "https://www.aerostratospheric.com/locations.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "Aerostratospheric operates from locations across the country, including the Corporate Office in Olney, Illinois; the Launch Site & Environmental Research Base in Birds, Illinois…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Mission",
+    "url": "https://www.aerostratospheric.com/mission.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Aerostratospheric mission: open atmospheric research. Lightweight high-altitude platforms, public datasets, and open science from Olney and Birds, Illinois.",
+    "hubs": [
+      "space"
+    ]
+  },
+  {
+    "title": "Data Hub: Weather, Radiation & Lightning Today",
+    "url": "https://www.aerostratospheric.com/msds-data-hub.html",
+    "date": "2026-12-29",
+    "category": "Data",
+    "description": "Live open data from Aerostratospheric: ground weather, radiation and lightning today, balloon flight data, GLOBE and UOGW. Our own data is available under CC BY 4.0; the third party KILCASEY47 Weather Underground feed is excluded. Part of Project Canis.",
+    "hubs": [
+      "data"
+    ]
+  },
+  {
+    "title": "Project Canis (Operation Canis Major): Open Stratospheric Data",
+    "url": "https://www.aerostratospheric.com/operation-canis-major.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Project Canis, formally Operation Canis Major, is Aerostratospheric’s open-data mission: radiation, lightning, ground weather, balloon flights and non-human biologics research…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Engineering Platforms",
+    "url": "https://www.aerostratospheric.com/platforms.html",
+    "date": "2026-12-29",
+    "category": "Platform",
+    "description": "Aerostratospheric engineered platforms and data tools: X2Griffon stratospheric profiler, x1Albatross jetstream drift, xFall2 black-box pack, xHABsat sensor array module, x2 USB…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Project Bloom, also known as Project B: Aerostratospheric launched the Bloom Nutrition can",
+    "url": "https://www.aerostratospheric.com/project-bloom-experimental.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Aerostratospheric launched the Bloom Nutrition can to 98,717 feet on the xStork system. This flight is Project Bloom, also known as Project B. Experimental. It flew from Round…",
+    "hubs": [
+      "space",
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Casey, IL Radiation Today: Live Geiger Counts & Open Data",
+    "url": "https://www.aerostratospheric.com/radiation.html",
+    "date": "2026-12-29",
+    "category": "Data",
+    "description": "Radiation today: live Geiger counts (CPM) and an estimated dose rate from the Aerostratospheric ground station, with hourly open data in UOGW. Part of Project Canis.",
+    "hubs": [
+      "data"
+    ]
+  },
+  {
+    "title": "Research & Non-Human Biologics",
+    "url": "https://www.aerostratospheric.com/research.html",
+    "date": "2026-09-02",
+    "category": "Research",
+    "description": "Aerostratospheric research: non-human biologics at xBioNexus, near-space science articles, open UOGW data papers with DOIs, and STEM education.",
+    "hubs": [
+      "biologics"
+    ]
+  },
+  {
+    "title": "Sponsors",
+    "url": "https://www.aerostratospheric.com/sponsors.html",
+    "date": "2026-12-29",
+    "category": "Support",
+    "description": "Sponsors supporting the X2Griffon high-altitude balloon program by Aerostratospheric. Launch site provided by Casey First Church of the Nazarene.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "xStork Near-Space Flights | Custom Engineered Payloads",
+    "url": "https://www.aerostratospheric.com/xstork.html",
+    "date": "2026-12-29",
+    "category": "Platform",
+    "description": "Custom engineered payloads and experimental promotional builds on xStork. Every flight carries a scientific flight computer that records stratospheric environmental data. Build a…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Kids Near Space Zone | STEM Portal",
+    "url": "https://www.aerostratospheric.com/MSDS2.html",
+    "date": "2026-09-02",
+    "category": "Page",
+    "description": "Interactive kids STEM portal with games, coins, save codes, NASA videos, volunteer opportunities for schools, and AeroBot. Learn stratosphere science with Aerostratospheric.",
+    "hubs": [
+      "stem"
+    ]
+  },
+  {
+    "title": "A Citizen Science Guide to Weather, the Sky and Near Space",
+    "url": "https://www.aerostratospheric.com/a-citizen-science-guide-to-weather-the-sky-and-near-space.html",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "A practical citizen science guide for adults, covering cloud, rain, sky brightness and aurora projects, good observations, and open balloon data.",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "A History of Spaceflight: From Early Rockets to the Moon and Back",
+    "url": "https://www.aerostratospheric.com/a-history-of-spaceflight-from-early-rockets-to-the-moon-and-back.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "A history of spaceflight, from early rockets and Goddard's 1926 launch to Sputnik, Apollo 11, the Space Shuttle, and Artemis II in 2026.",
+    "hubs": [
+      "space",
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "About High-Altitude Balloons",
+    "url": "https://www.aerostratospheric.com/about-high-altitude-balloons.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "A field guide to high-altitude and stratospheric balloons — how they work, what they measure, and how Aerostratospheric will fly lightweight platforms from its Launch Site &…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Aerostratospheric Academy | High Altitude Science & Certificates",
+    "url": "https://www.aerostratospheric.com/academy/",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Free interactive high altitude science, stratospheric flight engineering, payloads, telemetry, open data, and orbital mechanics classes with server-graded quizzes, badges, and…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Aerostratospheric Prototypes and Platforms",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=aerostratospheric-prototypes",
+    "date": "2026-12-30",
+    "category": "Platform",
+    "description": "Go inside Aerostratospheric's real engineering programs and prototype roadmap. Learn how our stratospheric flight systems, data tools, biological research, and space concepts work…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Amateur Radio, Telemetry, and Tracking",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=amateur-radio-tracking",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Track payloads across hundreds of kilometers using tiny milliwatt transmitters. Learn radio horizon geometry, APRS and LoRa telemetry, antenna polarization, and how to get started…",
+    "hubs": [
+      "stem"
+    ]
+  },
+  {
+    "title": "Cosmic Rays and Atmospheric Radiation",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=cosmic-rays-radiation",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "Measure invisible particles from deep space as your payload climbs through Earth's radiation shield. Learn how Geiger Mueller tubes work, why counts peak near 20 km, and how to…",
+    "hubs": [
+      "data",
+      "stem"
+    ]
+  },
+  {
+    "title": "Flight Prediction and Weather Modeling",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=flight-prediction-weather",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "Predict where a balloon will burst and land before you ever open a helium cylinder. Learn how global forecast grids, upper air soundings, and sensitivity runs turn weather data…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "stem"
+    ]
+  },
+  {
+    "title": "High Altitude Balloon Flight Mechanics",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=high-altitude-balloon-flight",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Learn the exact physics that take a payload from a launch field to 100,000 feet and back under canopy. Compute gross lift, neck lift, free lift, expected burst altitude, and…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Mission Operations, Safety, and Recovery",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=mission-operations-safety",
+    "date": "2026-12-30",
+    "category": "Mission",
+    "description": "Real aerospace authority is measured by discipline and safety. Master FAA Part 101 uncrewed free balloon rules, helium cylinder handling, flight line checklists, landowner…",
+    "hubs": [
+      "space",
+      "stem"
+    ]
+  },
+  {
+    "title": "Near Space, Orbits, and Space Exploration",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=near-space-orbits",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Understand the true physics separating near space balloon flights from orbital spacecraft. Calculate circular orbital speed, track the International Space Station live, and…",
+    "hubs": [
+      "space",
+      "stem"
+    ]
+  },
+  {
+    "title": "Open Data and the Aerostratospheric Data Hub",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=open-data-hub",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "We fly science to the edge of space and share every byte. Learn how the Aerostratospheric Data Hub organizes live atmospheric feeds, Unified Open Global Weather (UOGW) snapshots…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "stem"
+    ]
+  },
+  {
+    "title": "Open Science and Citizen Science",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=open-science-citizen-science",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Science belongs to everyone willing to observe carefully and check their work. Practice hypothesis design, reproducible lab notebooks, NASA GLOBE atmospheric reporting, and open…",
+    "hubs": [
+      "stem"
+    ]
+  },
+  {
+    "title": "Payloads, Sensors, and Flight Systems",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=payloads-sensors-systems",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Build reliable stratospheric payloads that survive extreme cold, vibration, and low pressure. Learn foam airframe design, battery chemistry, X2 Data Logger workflows, and our…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Planetary Stability and Earth Systems",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=planetary-stability",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Study how atmospheric, geomagnetic, seismic, and hazard signals interact across our planet. Learn how the Aerostratospheric Planetary Stability Score combines five live open…",
+    "hubs": [
+      "space",
+      "stem"
+    ]
+  },
+  {
+    "title": "Atmosphere and the Stratosphere",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=stratosphere-foundations",
+    "date": "2026-12-30",
+    "category": "Research",
+    "description": "Understand the vertical ocean of air above your launch site. Learn how pressure drops exponentially, why temperature reverses at the tropopause, and why 100,000 feet is the…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "xBioNexus and Stratospheric Biology",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=xbionexus-stratospheric-biology",
+    "date": "2026-12-30",
+    "category": "Research",
+    "description": "Study xBioNexus, the Aerostratospheric Advanced Environmental Research Base, and the planned non-human biologics research that compares flown samples with ground controls. No…",
+    "hubs": [
+      "stratosphere",
+      "biologics",
+      "stem"
+    ]
+  },
+  {
+    "title": "xStork Near Space Flight Service",
+    "url": "https://www.aerostratospheric.com/academy/class.php?class=xstork-near-space-flights",
+    "date": "2026-12-30",
+    "category": "Platform",
+    "description": "Study how xStork carries guest packages on vertical high altitude balloon flights, how our onboard flight computer system records stratospheric data, and how every flight…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Aerodynamics of Flight: Lift, Drag, Airfoils, and Boundary Layers Explained",
+    "url": "https://www.aerostratospheric.com/aerodynamics-of-flight-lift-drag-airfoils-and-boundary-layers.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How wings generate lift through pressure gradients and air deflection, why stalls happen at critical angle of attack, and how induced drag, parasitic drag, and boundary layers…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Aerospace Lab — 12 Interactive Atmosphere, Aviation & Space Tools",
+    "url": "https://www.aerostratospheric.com/aerospace-lab.html",
+    "date": "2026-12-30",
+    "category": "Research",
+    "description": "Explore 12 free interactive aerospace, atmosphere, stratosphere, aviation, and spaceflight calculators, live data dashboards, and physics sandboxes from Aerostratospheric.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Aerospace Library: Atmosphere, Stratosphere, Space, and Aviation Guides",
+    "url": "https://www.aerostratospheric.com/aerospace-library.html",
+    "date": "2026-12-30",
+    "category": "Research",
+    "description": "Explore Aerostratospheric's Aerospace Library: 16 in depth guides and 60 Knowledge Base articles covering atmospheric science, stratospheric engineering, orbital spaceflight, and…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Defense GIR",
+    "url": "https://www.aerostratospheric.com/aerostratospheric-defense-gir.html",
+    "date": "2026-09-02",
+    "category": "Page",
+    "description": "Aerostratospheric Defense GIR — open satellite indexes, hazard alerts, disaster feeds, military-keyword public landmarks, and defense-adjacent graphs with plain-language…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Defense Systems",
+    "url": "https://www.aerostratospheric.com/aerostratospheric-defense-systems.html",
+    "date": "2026-09-02",
+    "category": "Page",
+    "description": "Aerostratospheric Defense Systems for government and military applications. Stratospheric and tactical platforms including Aerodefener stealth-eye ISR, Aerocombat Hexicopter, and…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "Aerostratospheric.com — Mission Control",
+    "url": "https://www.aerostratospheric.com/aerostratospheric.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Aerostratospheric mission control. Jump to Flights, xLiveFlights, xDataHub, or explore the program.",
+    "hubs": [
+      "space",
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Sponsors & Official Affiliate Agencies Directory",
+    "url": "https://www.aerostratospheric.com/affiliate-directory.php",
+    "date": "2026-12-29",
+    "category": "Support",
+    "description": "Official verified Mission Support Affiliate Agencies and Flight Sponsors supporting Aerostratospheric and Operation Canis Major across the United States.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Mission Support Command How To Guides and Walkthroughs",
+    "url": "https://www.aerostratospheric.com/affiliate-how-to.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Step by step how to guides for the Aerostratospheric Mission Support Command: joining, agency registration, sharing your code, ranks, State Captain claims, points, leaderboard and…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "Mission Support Command Leaderboard & State Captains",
+    "url": "https://www.aerostratospheric.com/affiliate-leaderboard.php",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Aerostratospheric Mission Support Command leaderboard, part of Operation Canis Major: Admiral spotlight, State Captains directory, and 50-state Founder status tracker.",
+    "hubs": [
+      "space"
+    ]
+  },
+  {
+    "title": "Mission Support Rewards Store | Unlock Profile Frames, Themes & Badges",
+    "url": "https://www.aerostratospheric.com/affiliate-rewards.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "See the planned rewards for Aerostratospheric Mission Support Affiliates. Earn AeroCoin points through volunteer work and redeem them for profile badges, patches, events, and more…",
+    "hubs": [
+      "space",
+      "stem"
+    ]
+  },
+  {
+    "title": "Mission Support Command Terms",
+    "url": "https://www.aerostratospheric.com/affiliate-terms.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Plain English terms for the Aerostratospheric Mission Support Command, including FTC disclosure rules, volunteer ranks, agency listing fees, and AeroCoin points.",
+    "hubs": [
+      "space"
+    ]
+  },
+  {
+    "title": "Agricultural Research",
+    "url": "https://www.aerostratospheric.com/agricultural-research.html",
+    "date": "2026-12-29",
+    "category": "Research",
+    "description": "Aerostratospheric agricultural research: open ground and near-space weather data, and our 2027 North Central SARE preproposal for frost, rain and forecast tools built with…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Aircraft Propulsion: Piston, Turboprop, Turbofan, and Ramjet Engines Explained",
+    "url": "https://www.aerostratospheric.com/aircraft-propulsion-piston-turboprop-turbofan-and-ramjet-engines.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How air breathing aircraft engines produce thrust across every speed regime, from piston propellers and turboprops to high bypass turbofans, turbojets, ramjets, and scramjets.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "NACA 4-Digit Airfoil, Lift & Drag Explorer",
+    "url": "https://www.aerostratospheric.com/airfoil-lift-explorer.html",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "Interactive NACA 4-digit airfoil generator and lift/drag aerodynamics explorer with live wing geometry, streamlines, stall model, and force calculator.",
+    "hubs": [
+      "data"
+    ]
+  },
+  {
+    "title": "Airspace, Navigation, and Flight Instruments: From Pitot Static Systems to ADS B",
+    "url": "https://www.aerostratospheric.com/airspace-navigation-and-flight-instruments-pitot-static-to-adsb.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How pilots measure altitude and airspeed with pitot static instruments, navigate with VOR, ILS, and GNSS RNAV, operate across airspace classes A through G, and broadcast position…",
+    "hubs": [
+      "stratosphere",
+      "stem"
+    ]
+  },
+  {
+    "title": "True Airspeed, Mach & Visual Wind Triangle Calculator",
+    "url": "https://www.aerostratospheric.com/airspeed-mach-wind-calculator.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Free True Airspeed (TAS), Mach number, stagnation temperature, and visual aviation wind triangle calculator.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Analyzing and Publishing Weather Balloon Data: Profiles, Lapse Rate, Tropopause, Winds and DOIs",
+    "url": "https://www.aerostratospheric.com/analyzing-and-publishing-weather-balloon-data.html",
+    "date": "2026-12-29",
+    "category": "Data",
+    "description": "Analyzing and publishing weather balloon data: cleaning flight CSVs, altitude and temperature profiles, lapse rate, tropopause detection, wind from GPS drift, plotting, Zenodo…",
+    "hubs": [
+      "stratosphere",
+      "data"
+    ]
+  },
+  {
+    "title": "APRS Flight Tracking and Amateur Radio Telemetry Guide",
+    "url": "https://www.aerostratospheric.com/aprs-flight-tracking-and-amateur-radio-telemetry-guide.html",
+    "date": "2026-12-31",
+    "category": "Page",
+    "description": "Authoritative Aerostratospheric guide to tracking high-altitude balloons with VHF APRS: altitude-switched paths, iGates, payload dipole antennas, GPS flight mode, chase stations…",
+    "hubs": [
+      "stratosphere",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "Artificial Intelligence in Space: How Spacecraft Plan, Decide and Explore on Their Own",
+    "url": "https://www.aerostratospheric.com/artificial-intelligence-in-space-how-spacecraft-plan-decide-and-expl.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How is artificial intelligence used in space? See how onboard planners, science software, rover navigation and AI route planning help missions work alone.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Interactive Atmosphere Layers Explorer (0–1,000 km)",
+    "url": "https://www.aerostratospheric.com/atmosphere-layers-explorer.html",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "Interactive 0 to 1,000 km atmosphere layers explorer comparing troposphere, stratosphere, mesosphere, thermosphere, and exosphere physics.",
+    "hubs": [
+      "data"
+    ]
+  },
+  {
+    "title": "Atmospheric Optics: Rayleigh Scattering, Refraction, Halos, and Twilight",
+    "url": "https://www.aerostratospheric.com/atmospheric-optics-scattering-refraction-and-halos.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How sunlight interacts with air molecules, cloud droplets, and ice crystals to produce blue skies, red sunsets, 22 degree halos, mirages, and the dark sky of the stratosphere.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Atmospheric Thermodynamics and Lapse Rates: Stability, Parcel Theory, and Convection",
+    "url": "https://www.aerostratospheric.com/atmospheric-thermodynamics-and-lapse-rates-guide.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How air parcels cool as they rise, why dry and moist adiabatic lapse rates differ, and how atmospheric stability controls clouds, inversions, and severe thunderstorms.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Autonomous Robotics and AI in Space Exploration: Going Further for Science Data",
+    "url": "https://www.aerostratospheric.com/autonomous-robotics-and-ai-space-exploration.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How autonomous robotics and onboard AI push space exploration beyond human reach, overcome signal delay, and return vital open science data under Operation Canis Major.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Aviation Weather: METARs, TAFs, Icing, Turbulence, and Wind Shear",
+    "url": "https://www.aerostratospheric.com/aviation-weather-metars-tafs-icing-turbulence-and-wind-shear.html",
+    "date": "2026-12-30",
+    "category": "Data",
+    "description": "How pilots and flight crews interpret METAR observations and TAF forecasts, recognize structural icing and convective hazards, and manage clear air turbulence and microburst wind…",
+    "hubs": [
+      "data"
+    ]
+  },
+  {
+    "title": "Awarded Contracts and Grants",
+    "url": "https://www.aerostratospheric.com/awards.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "Grants, contracts, and partnerships awarded to Aerostratospheric in Olney, Illinois, including a $700 Skip Grant win and a $500 Hyperfix partnership award.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Balloon Launch Sites Map | High Altitude Balloon Launch Sites Around the World",
+    "url": "https://www.aerostratospheric.com/balloon-launch-sites-map.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "Interactive balloon launch sites map with Aerostratospheric sites in Birds and Casey, Illinois listed first, plus scientific balloon facilities worldwide: NASA Palestine and Fort…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Near-Space Conditions: UV, Radiation, Cold, and Low Pressure in the Stratosphere",
+    "url": "https://www.aerostratospheric.com/blog-near-space-conditions.html",
+    "date": "2026-12-29",
+    "category": "Data",
+    "description": "How ultraviolet light, cosmic radiation, sub-zero temperatures, and 1% atmospheric pressure shape stratospheric balloon flights and bio-space research.",
+    "hubs": [
+      "stratosphere",
+      "data"
+    ]
+  },
+  {
+    "title": "Open Tardigrade and Non-Human Biologics Data: How Research Records Are Published",
+    "url": "https://www.aerostratospheric.com/blog-open-tardigrade-data.html",
+    "date": "2026-12-29",
+    "category": "Research",
+    "description": "How Aerostratospheric structures paired study groups (AERO-554-A, B1/B2, C1/C2) and publishes transparent non-human biologics records on our Open Data Hub.",
+    "hubs": [
+      "biologics"
+    ]
+  },
+  {
+    "title": "How High-Altitude Balloon Payloads Are Recovered and Observed",
+    "url": "https://www.aerostratospheric.com/blog-payload-recovery-and-observation.html",
+    "date": "2026-12-29",
+    "category": "Research",
+    "description": "Step-by-step look at tracking, parachute descent, field recovery, and post-flight microscope observation for stratospheric bio-space missions.",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "What Are Tardigrades? Biology, the Tun State, and Space Research",
+    "url": "https://www.aerostratospheric.com/blog-what-are-tardigrades.html",
+    "date": "2026-12-29",
+    "category": "Research",
+    "description": "Plain-English guide to tardigrades (water bears): anatomy, cryptobiosis and the tun state, peer-reviewed space studies, and Aerostratospheric's planned xBioNexus research.",
+    "hubs": [
+      "biologics"
+    ]
+  },
+  {
+    "title": "Boundary Layer Meteorology: Turbulence, Mixing, and Surface Energy Fluxes",
+    "url": "https://www.aerostratospheric.com/boundary-layer-meteorology-turbulence-and-surface-fluxes.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How the lowest kilometer of the atmosphere exchanges heat, moisture, and momentum with Earth's surface, and why the diurnal boundary layer cycle governs launch winds and fog.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Brand and Promotional Flights | Custom Engineered Payloads",
+    "url": "https://www.aerostratospheric.com/brand-flights.html",
+    "date": "2026-12-29",
+    "category": "Mission",
+    "description": "Custom engineered payloads and experimental promotional builds for brands flying products to the stratosphere on xStork, with stratospheric science data from every flight. Build a…",
+    "hubs": [
+      "space",
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Going Green · Carbon Impact, RECs & Flight Safety",
+    "url": "https://www.aerostratospheric.com/carbon-impact.html",
+    "date": "2026-12-29",
+    "category": "Support",
+    "description": "Aerostratospheric Going Green: carbon estimates, Renewable Energy Credits, Stripe Climate, ENERGY STAR for Commercial Buildings and Industrial Plants, Project Green Schools, GEEP…",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Careers",
+    "url": "https://www.aerostratospheric.com/careers.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "Open roles at Aerostratospheric — Director of Partnerships in Olney, Illinois, Aerospace & Launch volunteer internships, and a remote Outreach Coordinator internship.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Certificate",
+    "url": "https://www.aerostratospheric.com/certificate.html",
+    "date": "2026-12-26",
+    "category": "Page",
+    "description": "Aerostratospheric STEM certificate page: view and print the certificate earned by completing STEM lessons and quizzes on weather, balloons and open atmospheric data.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Certificate $10",
+    "url": "https://www.aerostratospheric.com/checkout.html",
+    "date": "2026-12-26",
+    "category": "Page",
+    "description": "Checkout page for the Aerostratospheric STEM certificate.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Closed-Loop Life Support: How Bioregenerative Systems Recycle Air, Water and Waste",
+    "url": "https://www.aerostratospheric.com/closed-loop-life-support-how-bioregenerative-systems-recycle-air-wat.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How bioregenerative life support uses microbes, algae and plants to recycle air, water and waste into food and oxygen for long space missions.",
+    "hubs": [
+      "stem"
+    ]
+  },
+  {
+    "title": "Interactive WMO Cloud & Stratospheric Sky Identifier",
+    "url": "https://www.aerostratospheric.com/cloud-identifier.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "Interactive cloud identifier covering all 10 WMO cloud genera plus polar stratospheric nacreous and noctilucent clouds with launch weather guidance.",
+    "hubs": [
+      "stratosphere"
+    ]
+  },
+  {
+    "title": "Clouds, Humidity and the Water Cycle: How Water Moves Through the Atmosphere",
+    "url": "https://www.aerostratospheric.com/clouds-humidity-and-the-water-cycle-how-water-moves-through-the-atmo.html",
+    "date": "2026-12-30",
+    "category": "Research",
+    "description": "A friendly guide to water in the atmosphere: evaporation, humidity, dew point, how clouds form, the main cloud types, and how rain returns water to Earth.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Coming Home from Space: How Spacecraft Reentry and Heat Shields Work",
+    "url": "https://www.aerostratospheric.com/coming-home-from-space-how-spacecraft-reentry-and-heat-shields-work.html",
+    "date": "2026-12-30",
+    "category": "Page",
+    "description": "How spacecraft reentry works: why returning from orbit is so hard, how heat shields protect crews, and how capsules and spaceplanes slow down and land.",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Community Outreach & Involvement",
+    "url": "https://www.aerostratospheric.com/community-outreach.html",
+    "date": "2026-12-29",
+    "category": "Page",
+    "description": "Join Aerostratospheric community outreach. Volunteer for high-altitude balloon launches, STEM education through NearSpace Kids, ham radio tracking, NASA GLOBE citizen science…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Aerostratospheric Contact Us & Tech Support - Knowledgebase",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php",
+    "date": "2026-09-02",
+    "category": "Support",
+    "description": "Aerostratospheric Contact Us & Tech Support Aerostratospheric.com Help Desk Aerostratospheric Contact Us & Tech Support Knowledgebase Suggested knowledgebase articles…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is Aerostratospheric?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=1",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric Inc is an Illinois not-for-profit corporation. We design, build, and fly lightweight high-altitude platforms, collect near-space and surface observations, and…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Why do latex high-altitude balloons burst?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=10",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Outside pressure falls as the balloon climbs. The helium inside expands. Latex can stretch to many times its launch diameter, but not infinitely. When the film reaches its elastic…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to read UOGW anomaly alerts and research screens on xDataHub",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=100",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The UOGW anomaly alerts on the xDataHub are an automated research screen. Each row is a sampled place that crossed a heat, cold, wind, pressure, or marine wave threshold in the…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to cite UOGW and xDataHub data (Zenodo DOI and credit lines)",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=101",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "To cite the Unified Open Global Weather (UOGW) commons formally, use its Zenodo data paper DOI: 10.5281/zenodo.21880000 . When you reuse a specific number, graph, or package from…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is xStrato2.1? Windows 11 desktop companion for xPlorer",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=102",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xStrato2.1 is Aerostratospheric’s Windows 11 desktop companion to the xPlorer Program. It ships on a branded Aerostratospheric USB; plug it in, the program opens, signs into your…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Aerostratospheric Store: products, checkout, and order help",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=103",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric Store at aerostratospheric.com/store.html sells two first-party products — the X2 Data Logger and the xStrato2.1 Windows program — plus Aerostratospheric apparel…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Careers and internships at Aerostratospheric: open roles and how to apply",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=104",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric’s careers page lists one paid, full-time Director of Partnerships seat at the Olney, Illinois office, three part-time Aerospace & Launch internships that report…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Volunteer roles at Aerostratospheric: field teams, tracking, and remote data work",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=105",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric recruits volunteers for field teams in Illinois and for remote work anywhere: the Launch Site Team, the Midwest Payload Ground Recovery Team (MPGR) , tracking…",
+    "hubs": [
+      "stratosphere",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the Kids Near Space Zone? Free STEM games, lessons, and certificates",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=106",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Kids Near Space Zone is Aerostratospheric’s free STEM portal for young explorers, families, and teachers. Kids play high-altitude balloon science games, earn coins and badges…",
+    "hubs": [
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "Going Green: the carbon footprint of an Aerostratospheric science flight",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=107",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric publishes an estimate of about 45 kg CO₂e per X2Griffon-class science flight . The balloon burns nothing in flight, so almost all of that footprint is on the…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is xHABsat?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=108",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xHABsat is Aerostratospheric’s high altitude sensor array module. An Arduino flight computer runs the array, samples the sensors, drives a small color OLED, and logs the flight to…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Where is xBioNexus, Aerostratospheric's Launch Site & Environmental Research Base?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=109",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xBioNexus (Aerostratospheric Advanced Environmental Research Base), our Launch Site & Environmental Research Base (606 W Eagle Drive, Birds, IL 62427), is in Birds, Illinois. This…",
+    "hubs": [
+      "stratosphere",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "Do Aerostratospheric balloons use helium or hydrogen?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=11",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric uses helium only . Helium is inert. Hydrogen lifts more and costs less, and professional weather services use it with trained crews, but we do not fly hydrogen…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is Aerostratospheric's non-human biologics research?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=110",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "It is planned, upcoming research at xBioNexus (Aerostratospheric Advanced Environmental Research Base) in Birds, Illinois. Living non-human biologics (tardigrades, a microscopic…",
+    "hubs": [
+      "stratosphere",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "What are non-human biologics?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=111",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "In our research, non-human biologics are tardigrades, a microscopic animal sometimes called water bears. They are harmless classroom organisms from an educational supplier…",
+    "hubs": [
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "Where do your non-human biologics cultures come from?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=112",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Our high-quality living tardigrade cultures are sourced from Carolina Biological Supply Company. Related: Non-Human Biologics Research No flights yet and no results claimed…",
+    "hubs": [
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "Where will this research take place?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=113",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "At xBioNexus, our Launch Site & Environmental Research Base at 606 W Eagle Drive, Birds, IL 62427 (Footage: 12,196.8 sq ft). Sealed flight samples will be kept at the base until…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Will the data be shared?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=114",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Yes. We plan to share flight conditions (temperature, pressure, UV and radiation logs), observation records (pre-flight, ground-control and post-recovery) and methods on the UOGW…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Operation Canis Major (Project Canis): Aerostratospheric's open stratospheric and atmospheric data mission",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=115",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Operation Canis Major, often called Project Canis, is Aerostratospheric's mission objective: to provide open research and data from the stratosphere and atmosphere, unrestricted…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What radiation does Aerostratospheric measure, and what do the numbers mean?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=116",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric measures ionizing radiation : the background of cosmic rays and natural radioactivity that is around all of us. A GMC-800 Geiger counter at the Casey, Illinois…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What happens on a stratospheric balloon flight, from launch to recovery?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=117",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A stratospheric balloon flight carries a small science payload from the ground, through the weather layer, and into the stratosphere , the calm, thin layer of air that starts…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How can I watch an Aerostratospheric launch, in person or online?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=118",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "You can follow an Aerostratospheric balloon flight from anywhere with a phone or computer, and some launches also have a public viewing area. This article pulls the options…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do I read today's Casey weather, radiation and lightning on the Data Hub?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=119",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Data Hub (xDataHub) is Aerostratospheric's free live science board. It shows what the Casey, Illinois fixed weather station (KILCASEY47) is measuring right now, alongside…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Is a high-altitude balloon the same as a weather balloon?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=12",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Weather balloons are one kind of high-altitude balloon: small latex envelopes carrying a radiosonde for a 1–2 hour atmospheric profile. \"High-altitude balloon\" also covers…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Project Canis timeline: what has Operation Canis Major done so far, and what is next?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=120",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Operation Canis Major , often referred to or called Project Canis , is Aerostratospheric's mission objective: open, unrestricted research and data from the atmosphere and…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How are the non-human biologics study groups set up, and what will the flights compare?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=121",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric's non-human biologics research (tardigrades, a microscopic animal) is underway, and stratospheric flights are scheduled. The study is built around one culture…",
+    "hubs": [
+      "stratosphere",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do Aerostratospheric memberships work, and what do members get?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=122",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "An Aerostratospheric membership is the simplest way to back our open research and near-space data missions. Membership is $20.63 per year or $4.13 per month , and you can join…",
+    "hubs": [
+      "stratosphere",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is Up Above Us, Aerostratospheric's magazine, and how do I get a copy?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=123",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Up Above Us is Aerostratospheric's magazine of near-space science, flights and open data. Edition 13 is the December 2026 issue. Read it free online Every edition can be read free…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the Aerostratospheric Space Program?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=124",
+    "date": "2026-11-04",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric Space Program is a future, conceptual orbital program built around small PocketQube and CubeSat-class satellites. It is separate from our near-space…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "CubeSat build days",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=125",
+    "date": "2026-11-04",
+    "category": "Knowledge Base",
+    "description": "Book Aerostratospheric for your school, library or event. Participants build a small CubeSat-style payload for a planned future launch. Flights depend on weather and FAA rules…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "PocketQube basics",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=126",
+    "date": "2026-11-04",
+    "category": "Knowledge Base",
+    "description": "A PocketQube is a very small satellite built from 5 cm cube units. A CubeSat uses 10 cm cube units. Both formats are popular with universities and student teams because they are…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How sponsors and schools can take part",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=127",
+    "date": "2026-11-04",
+    "category": "Knowledge Base",
+    "description": "Schools, libraries and groups can book a CubeSat build day. See the booking section on the STEM page or Community outreach . Businesses and organizations can choose a priced…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "xStork Refund, Cancellation and Reschedule Policy",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=128",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Policy adopted September 11, 2026 (paper policy). Posted online November 14, 2026. Updated November 22, 2026. This article explains when an xStork hosted research flight is…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is SkyNODE technology?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=129",
+    "date": "2026-11-24",
+    "category": "Knowledge Base",
+    "description": "SkyNODE technology is working now and lets people nearby send short text messages when cell service is down. It is integrated with a ground station that reaches the Clark County…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Can you see a high-altitude balloon from the ground?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=13",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Sometimes—for the first minutes after launch—you may see the balloon as a bright white dot. At float or near-burst altitude it is far too small and too high to spot without…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to connect to the SkyNODE mesh",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=130",
+    "date": "2026-11-24",
+    "category": "Knowledge Base",
+    "description": "To use the SkyNODE mesh, a person on the ground uses a companion radio and a phone, not the airship itself. What you need A companion radio already set up for the SkyNODE mesh…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How far might the SkyNODE mesh reach?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=131",
+    "date": "2026-11-24",
+    "category": "Knowledge Base",
+    "description": "A radio up on the xAirship-S can often talk farther than the same radio sitting on the ground. That is the simple idea behind the airborne SkyNODE repeater. The xAirship-S is…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Emergency deployment of the SkyNODE mesh",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=132",
+    "date": "2026-11-24",
+    "category": "Knowledge Base",
+    "description": "The SkyNODE mesh is meant for short text messages when cell service is down. It is not a phone system, it is not a replacement for official emergency radio, and it is not a…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "About locations",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=133",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric operates from locations across the country. This article explains each site and points you to Our Locations for maps, land descriptions, and links to programs…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How xStork stratospheric flights work: science and commercial missions",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=134",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xStork is Aerostratospheric's near-space flight service, which carries a guest package on a vertical high-altitude balloon flight that rises into the stratosphere and comes back…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "xDataHub: free weather, radar, radiation widgets, and open data",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=135",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xDataHub is Aerostratospheric's free, public open data board, where readings from our own ground sensors in Casey, Illinois sit next to public weather, radar, and satellite layers…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "SkyNODE emergency mesh radio network and regional coverage",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=136",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "SkyNODE is Aerostratospheric's emergency mesh radio network, which lets people nearby send short text messages to one another when cell service is down. It combines a small radio…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Non-human biologics stratospheric research and published records",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=137",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric's non-human biologics research is an open study of how small, harmless non-human biologics respond to a real high-altitude balloon flight into the stratosphere…",
+    "hubs": [
+      "stratosphere",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "Operation Canis Major, the High Altitude Science Summit, and membership",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=138",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Operation Canis Major, often called Project Canis, is Aerostratospheric's mission objective: to provide open research and data from the stratosphere and atmosphere, unrestricted…",
+    "hubs": [
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "Project B. Experimental: the contracted xStork flight to 98,717 feet",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=139",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Project B. Experimental is a contracted payload flight that Aerostratospheric completed on its xStork platform, the near-space flight service that carries a guest package on a…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Why use balloons instead of satellites for atmospheric profiles?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=14",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Satellites see large areas but look through the whole atmosphere and cannot hover. Balloons sit in the air they measure, cost far less, return the hardware, and can fly on a few…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Live lightning detection at the Casey ground station",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=140",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric runs a fixed ground station in Casey, Illinois, and one of its sensors watches for nearby lightning. The lightning detector counts nearby strikes and reports how…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Agricultural research and the free frost, rain, and forecast-check tools",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=141",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric collects and publishes open weather observations from the ground and from near space. Part of that work is farmer-facing education: free frost, rain, and…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Free STEM labs and the STEM Learning Platform",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=142",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric STEM Learning Platform turns the physics behind near-space ballooning into short hands-on labs. Most of it is free, works in a classroom or at a kitchen…",
+    "hubs": [
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "xPlorer: saved cities, graphs, forecasts, and STEM certificates",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=143",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xPlorer is Aerostratospheric's free signed-in workspace for cities, graphs, forecasts, models, and STEM learning. It is not the live balloon map. It is a personal data board where…",
+    "hubs": [
+      "data",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "The public UOGW data API: catalogs, daily packages, and citation",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=144",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Unified Open Global Weather data commons, called UOGW, is curated by Aerostratospheric and can be read by people in a browser or by scripts and apps. The machine side is…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "xFall2: the failsafe black-box pack flown on every mission",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=145",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xFall2 is Aerostratospheric's failsafe fallback precaution pack. It is a dedicated black-box data package flown on every mission as an independent recovery and logging layer. If…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "x1Albatross: the jetstream drift platform and its September envelope check",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=146",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "x1Albatross is Aerostratospheric's mid-altitude drift platform, formerly called MAD-AP. It is engineered for persistent mid-altitude flight by using a smaller helium balloon sized…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "X2Griffon: the flagship stratospheric profiler and its maiden flight",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=147",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "X2Griffon is Aerostratospheric's flagship stratospheric platform, formerly called AmUP01. It is a lightweight high-altitude balloon platform designed for rapid ascents to…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "The X2 data logger: a single-use USB temperature recorder",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=148",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric X2 is a single-use USB temperature data logger built for high-altitude science. Balloon payloads leave a warm field, climb through a very cold tropopause…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Going Green: carbon estimates, Renewable Energy Credits, and flight safety",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=149",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Going Green is the Aerostratospheric initiative for environmental protection, the atmosphere, and flight safety. It is listed as Program GG-01 on our Going Green page , which…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Latex balloon burst physics for high-altitude flights",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=15",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "As a latex HAB climbs, ambient pressure drops and the helium volume grows. Skin stress rises until the film hits its elastic limit and tears. Burst altitude is influenced by…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "The Aerostratospheric Space Program: CubeSat and PocketQube build days",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=150",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric Space Program is our future, conceptual orbital program built around tiny PocketQube and CubeSat class satellites. It is separate from our near space…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Ground level radiation and Geiger counting at the Casey station",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=151",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric runs a fixed Geiger counter at our ground station in Casey, Illinois, and publishes its readings as open data. The Casey radiation page shows how much natural…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Up Above Us magazine and Aerostratospheric publications",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=152",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Up Above Us is the magazine of Aerostratospheric, a print and digital magazine about near space science, flights, and open data, published from Olney in southern Illinois. The…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Community outreach, volunteering, and ways to take part",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=153",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric is an Illinois nonprofit based in Olney, Illinois. We invite educators, ham radio operators, citizen scientists, landowners, and neighbors to take part in open…",
+    "hubs": [
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "Flight and launch safety for Aerostratospheric high altitude balloon missions",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=154",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric designs, builds, and flies lightweight high altitude balloon platforms with a commitment to safe, transparent, FAA aware operations. We never operate in a manner…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "The xPrototypes bench: airships, radar reflectors, and printed flight hardware",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=155",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xPrototypes is the Aerostratospheric shop test lab. As the xPrototypes page puts it, xPrototypes fly with the platforms, the platforms stay the catalog, and this page is the…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "xHABsat: the high altitude sensor array module",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=156",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xHABsat is the Aerostratospheric high altitude sensor array module. It is a Midwest built Arduino array that rides our flight platforms, shows live status on a small onboard…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "xPredict: the free burst calculator and landing predictor",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=157",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "xPredict is a free burst calculator and flight predictor from Aerostratospheric. You enter your balloon and hanging mass, drop a launch pin, and get the fill, the burst, and a…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Our locations: Olney, xBioNexus in Birds, the Casey weather station, and New Mexico",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=158",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric operates from locations across the country. The Our Locations page describes four sites: our Corporate Office in Olney, Illinois, our Launch Site and…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the tropopause? How to find it in a balloon profile",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=159",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The tropopause is the boundary between the troposphere, the weather layer we live in, and the stratosphere above it. You can find it on a balloon temperature profile by looking…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the X2Griffon high-altitude balloon platform?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=16",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "X2Griffon is Aerostratospheric's flagship stratospheric profiler. Total system mass is about 1.01 lb (~458 g) in a small waterproof ABS box. It records temperature, humidity…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Atmospheric pressure by altitude, and the Armstrong limit explained",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=160",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Atmospheric pressure falls steadily as you climb, and it falls fastest in the lower atmosphere. Near the ground the air presses down with the weight of everything above it. Higher…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How cold is the stratosphere? Temperatures on a balloon flight",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=161",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The stratosphere is very cold, but it is not coldest at the top. Air cools as a balloon climbs through the troposphere and reaches its lowest temperatures around the tropopause…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "The ozone layer and the stratosphere: why temperature rises with height",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=162",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The ozone layer sits in the stratosphere, and it is the main reason the stratosphere gets warmer as you climb. Ozone absorbs much of the Sun's ultraviolet radiation, and that…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is a NOTAM for a balloon launch? Reading a real example",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=163",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A NOTAM is a Notice to Air Missions, a notice filed with aviation authorities to warn pilots and flight planners about activity or hazards in the airspace. For a high altitude…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Near space photography: what cameras see from the stratosphere",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=164",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Near space photography is the practice of taking photos and video from high altitude balloons in the stratosphere, far above where airliners fly. From those heights the horizon…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Stratospheric balloons, sounding rockets and CubeSats compared",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=165",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Stratospheric balloons, sounding rockets and CubeSats study the atmosphere and space in different ways. A balloon rises slowly into the stratosphere, spends time there, and brings…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "A short history of stratospheric ballooning",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=166",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Stratospheric ballooning grew out of the first human flights in 1783 and became a science tool in the late 1800s and early 1900s, when unmanned sounding balloons carried recording…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Weather instruments explained: thermometers, hygrometers, barometers and anemometers",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=167",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Weather instruments measure the state of the air around us. A thermometer measures temperature, a hygrometer measures humidity, a barometer measures air pressure, and an…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Citizen science weather observations: how volunteers help atmospheric science",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=168",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Citizen science weather observations are measurements made by volunteers, schools and community groups, often with a home or school weather station, and shared openly so others…",
+    "hubs": [
+      "data",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "Weather balloon knots, cordage and swivels: a flight line rigging guide",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=169",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Weather balloon knots hold the flight line together from the balloon neck to the payload. The right cord, knots that stay tied under a sudden jerk, and a swivel that stops the…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is x1Albatross mid-altitude drift platform?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=17",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "x1Albatross is a mid-altitude drift platform. It uses a smaller helium balloon to sit in the jet stream for longer observations, with circumnavigation-class endurance as a design…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to calculate free lift, neck lift and ascent rate for a weather balloon",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=170",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "To calculate free lift, start with the neck lift, the upward pull measured at the balloon neck, and subtract the weight of everything hanging under the balloon. Free lift is the…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Helium vs hydrogen for weather balloons: lift, cost and gas safety",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=171",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "In the helium vs hydrogen question for weather balloons, hydrogen lifts a little more per cubic meter and often costs less, but it is flammable. Helium lifts slightly less and is…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to rig an inline parachute for weather balloons",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=172",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "To rig an inline parachute for a weather balloon, place it in the flight line with the apex, the top of the canopy, facing the balloon. Tie the neck line to the apex loop, gather…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Part 101 breakaway weak links and radar reflectors on balloon flight trains",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=173",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A Part 101 breakaway weak link is a section of the suspension between a weather balloon and its payload that separates when struck hard enough. Under 14 CFR 101.1(a)(4)(iv), Part…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Weather balloon inflation rig: regulators, fill hoses and nozzles",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=174",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A weather balloon inflation rig is the set of equipment used to fill a latex balloon with helium in a controlled way. It usually includes a secured cylinder, a helium regulator, a…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Launching a weather balloon in wind: crew roles and hand release",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=175",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Launching a weather balloon in wind takes a briefed crew, a clear downwind path and a calm release. Wind pushes the balloon sideways as it climbs, and gusts can swing the payload…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Payload thermal management and lithium batteries for the stratosphere",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=176",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Payload thermal management keeps a weather balloon's electronics and batteries working through the coldest part of the flight, near the tropopause, where temperatures can reach…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is a HAPS (High-Altitude Platform Station)? How stratospheric platforms work",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=177",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A HAPS, or High-Altitude Platform Station, is a radio station carried by an aircraft, airship or balloon that stays in the stratosphere at a roughly fixed position over the Earth…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "HAPS vs LEO satellites and cell towers: latency, coverage and persistence compared",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=178",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "HAPS, LEO satellites and cell towers can all carry wireless signals, but they sit at very different heights, and height shapes everything else. A HAPS (High-Altitude Platform…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "Stratospheric station-keeping: how HAPS and drift platforms navigate winds at 60,000 to 70,000 feet",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=179",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Stratospheric station-keeping means holding an aircraft, airship or balloon at or near a set position high above the Earth, even though the air around it is always moving. Between…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What does the Casey ground weather station do?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=18",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Casey ground station is a continuous personal weather station that contributes to NASA GLOBE . It gives every flight a surface reference—the bottom of the profile that the…",
+    "hubs": [
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Zero-pressure vs superpressure balloons: how long-duration stratospheric flights stay aloft",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=180",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Zero-pressure and superpressure balloons are the two main designs for long stratospheric flights, and the difference is whether the helium inside can escape. A zero-pressure…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Solar-powered HAPS aircraft vs stratospheric airships: power, batteries and envelope design",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=181",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Solar-powered HAPS aircraft and stratospheric airships are two ways to keep a HAPS (High-Altitude Platform Station) in the stratosphere for weeks or months. The aircraft stays up…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Rigid airships, semi-rigid airships and non-rigid blimps: how each structure works",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=182",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Airships are grouped into three types by how they keep their shape: rigid, semi-rigid and non-rigid. A rigid airship has a full internal frame. A semi-rigid airship has a keel…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Early airship history: from Henri Giffard's 1852 steam dirigible to Santos-Dumont and the Zeppelins",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=183",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Early airship history is the story of turning a drifting balloon into a steerable aircraft. Balloons had flown since 1783, but they went wherever the wind took them. Over the next…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "History of blimps in the United States: from early non-rigid airships to Goodyear and modern broadcasting",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=184",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The history of blimps in the United States runs from small non-rigid airships in the early 1900s to the familiar advertising and broadcast airships seen above stadiums today. A…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Why airships switched from hydrogen to helium: lifting gas physics and the 1937 Hindenburg turning point",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=185",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Airships switched from hydrogen to helium because helium does not burn, while hydrogen is highly flammable. Hydrogen lifts a little more and was once cheaper and easier to get, so…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Modern stratospheric airships and the future of lighter-than-air atmospheric science",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=186",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Modern stratospheric airships are large, helium-filled craft designed to fly near 20 km for long periods, using electric motors and solar power. They are one of the vehicle types…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is MeshCore? How directed LoRa mesh networking works",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=187",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "MeshCore is free, open-source firmware for small LoRa radios that lets people send short text messages without cell service or the internet. Radios pass messages from one to the…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "MeshCore vs Meshtastic: routing, node roles, airtime and when to use each",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=188",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "MeshCore vs Meshtastic is a common question for anyone starting a LoRa mesh. Both are open-source projects that send short messages over LoRa radios without cell service or the…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "MeshCore node roles explained: Companion Radio, Repeater and Room Server",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=189",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "MeshCore node roles decide what a radio does on the mesh. When you flash a device, you choose a firmware role. The three roles most community networks use are the Companion Radio…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "When was the X2Griffon maiden science flight?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=19",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The X2Griffon maiden science flight was scheduled for 19 September 2026 in the Casey, Illinois area as a community event. Check the mission schedule on aerostratospheric.com for upcoming…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Choosing LoRa hardware and antennas for MeshCore",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=190",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Choosing LoRa hardware for MeshCore starts with the role the radio will play, the power available, and the antenna. A companion carried in a pocket has different needs from a…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Building a solar MeshCore repeater for rural and off-grid community coverage",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=191",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A solar MeshCore repeater is a dedicated relay that runs from a solar panel and battery, so it can sit on a high site with no mains power. In rural areas, where cell coverage can…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "MeshCore RF line-of-sight: how elevation and high-altitude relays extend 915 MHz LoRa range",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=192",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "MeshCore line-of-sight is the main factor behind 915 MHz LoRa range. These signals travel mostly in straight lines, so a repeater that sits higher, above trees, buildings and the…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "What is a rockoon? How two-stage balloon-to-rocket launches work toward the Kármán line",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=193",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A rockoon is a rocket that is carried up by a balloon before it is fired. The name joins \"rocket\" and \"balloon\". The balloon lifts the rocket above most of the atmosphere before…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "St. Michael: Aerostratospheric suborbital shuttle piloted by a humanoid robot, two-stage architecture and prototype roadmap",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=194",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "St. Michael is a suborbital rocket ship piloted by a humanoid robot, for the Aerostratospheric Space Program. It is a rockoon: a large helium balloon acts as Stage 1 and lifts the…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How high is the ISS compared with a weather balloon? ISS altitude vs weather balloon altitude",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=195",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The International Space Station (ISS) orbits at an average altitude of about 420 km (about 260 miles) above Earth. A weather balloon usually bursts somewhere between about 27 km…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to spot the ISS from Illinois and the Midwest: seeing the International Space Station",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=196",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "You can see the International Space Station (ISS) from Illinois and anywhere else in the Midwest with your bare eyes. It looks like a bright, steady point of light that moves…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to contact the ISS by ham radio: ARISS frequencies and basics",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=197",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Licensed amateur radio operators, often called hams, can listen to and sometimes talk with the International Space Station (ISS). The program that makes this possible is ARISS…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "What science happens on the ISS? Microgravity research, Earth observation and atmosphere studies",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=198",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The International Space Station (ISS) is a working laboratory in orbit. Crews from the partner agencies live and work there, running experiments that cannot be done the same way…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "What happens when the ISS retires? Deorbit plans and the commercial space stations that follow",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=199",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The International Space Station (ISS) will not stay in orbit forever. NASA and its partners plan to end station operations and bring the ISS down in a controlled deorbit over a…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "Where does Aerostratospheric operate?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=2",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric headquarters correspondence is at 801 S West St, Suite 101, Olney, IL 62450 . Launch operations in Illinois are based at our Launch Site & Environmental Research…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What sensors does X2Griffon measure on a HAB flight?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=20",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "On X2Griffon, Aerostratospheric records: GPS position (including Maidenhead grid) Altitude and 3-D velocity Fast-response temperature profile Dual-sensor humidity with active…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Where are scientific balloons launched around the world? Balloon launch sites map and facilities",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=200",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Scientific balloons fly from a small number of dedicated launch sites spread across every inhabited continent and Antarctica. Each site is chosen for the same basic reasons…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How Aerostratospheric picks a launch site in Illinois: Birds, Casey and recovery planning",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=201",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A good balloon launch site is mostly about what happens after release. The balloon climbs for an hour or two, drifts with the wind, bursts high in the stratosphere, and the…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is NASA's Columbia Scientific Balloon Facility in Palestine, Texas?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=202",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Columbia Scientific Balloon Facility, often shortened to CSBF, is NASA's scientific balloon facility in Palestine, Texas. It is the home base for much of NASA's balloon work…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Why launch balloons from Antarctica? NASA long duration balloons at McMurdo Station",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=203",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Antarctica might seem like a hard place to launch a balloon, but it is one of the best places in the world for very long flights. NASA launches long duration scientific balloons…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to choose a weather balloon launch site: airspace, FAA Part 101 basics and recovery",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=204",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Choosing a weather balloon launch site means thinking about the launch itself and about the whole flight. The site needs open ground, safe airspace, workable weather and a…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you plan a weather balloon research flight from question to flight plan?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=205",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A weather balloon research flight starts with a question, not with the balloon. When the question is clear, every later choice gets easier: which sensors to fly, how high to go…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What team roles does a weather balloon research flight need?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=206",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A weather balloon launch has many small jobs happening at once. Someone is filling the balloon, someone is checking sensors, someone is watching the tracker, and someone needs to…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you keep a chain of custody for weather balloon samples and flight data?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=207",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Chain of custody means being able to show where a sample or data file has been, who handled it, and when, from the moment it is collected until it is archived or analyzed. It…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you calibrate a temperature sensor for a weather balloon flight?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=208",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Calibration means comparing a sensor with a known reference and recording the difference. A full laboratory calibration needs reference equipment, but every balloon team can run…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What sample rate should a weather balloon data logger use?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=209",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Sample rate is how often a data logger records a reading. There is no single right answer for every flight. The best rate depends on how much detail your research question needs…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Is flying a high-altitude balloon legal in the United States?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=21",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Yes, when flown under the rules that apply. In the United States, unmanned free balloons are covered by 14 CFR Part 101 . The detailed Subpart D requirements depend mainly on…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you set timestamps on weather balloon flight data?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=210",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Every reading from a balloon flight needs a time. Time links a temperature reading to an altitude, a GPS position to a wind estimate, and a camera frame to a moment in the flight…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do APRS, LoRa and satellite trackers compare for weather balloon recovery?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=211",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "No single tracker works everywhere. Radio links depend on range, terrain and receivers, and satellite devices depend on coverage and service plans. That is why many balloon teams…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "data",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you plan a weather balloon chase route?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=212",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A chase route is the plan for getting the recovery team close to the payload after it lands. A good route starts from the predicted landing area, follows roads the team can drive…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What recovery gear should a weather balloon chase team pack?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=213",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Recovery can take the team far from the launch site, into fields, woods or rural roads, sometimes late in the day. Packing the right gear before launch makes the search safer and…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you clean a weather balloon flight CSV before analysis?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=214",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Cleaning means finding and handling problems in flight data without hiding them. A clean file makes profiles, lapse rates and wind estimates more reliable. The key rule is simple…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you calculate lapse rate from weather balloon data?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=215",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The lapse rate describes how temperature changes with height. It is one of the most useful numbers you can calculate from a balloon flight, because it shows where the atmosphere…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you estimate wind from GPS drift on a weather balloon flight?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=216",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A free balloon drifts with the wind, so the change in its GPS position over time gives an estimate of the wind at that height. The National Weather Service notes that tracking a…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you publish weather balloon data with a DOI on Zenodo?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=217",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Publishing your balloon data openly lets others find, check and reuse it. A DOI, or Digital Object Identifier, gives the dataset a permanent link that people can cite. Zenodo is a…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What are the go or no go weather criteria for a weather balloon launch?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=218",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A go or no go decision decides whether a launch goes ahead, is delayed, or is canceled. Good teams set their criteria in writing before launch day, so the decision is based on…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Which FAA Part 101 rules apply to weather balloons, and when?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=219",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "In the United States, the FAA rules for balloons, kites, amateur rockets and unmanned free balloons are in 14 CFR Part 101. Not every small balloon falls under every part of these…",
+    "hubs": [
+      "stratosphere",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is 14 CFR Part 101 for unmanned free balloons?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=22",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "14 CFR Part 101 is the Federal Aviation Regulation covering moored balloons, kites, amateur rockets, and unmanned free balloons. For HAB operators, Subpart D is the key section…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the Aerostratospheric Mission Support Command, and what is its mission?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=220",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric Mission Support Command is a grassroots network of individuals and businesses who help spread the word about Operation Canis Major, often called Project…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How does the Mission Support Command rank system work, from Recruit to Admiral?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=221",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "The Mission Support Command rank system is a ladder of six unpaid volunteer titles. Most ranks depend on verified recruits, meaning people who registered with your affiliate code…",
+    "hubs": [
+      "space",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do you become a State Captain, and how do first in state claims work?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=222",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "A State Captain is the volunteer leader of one state chapter in the Aerostratospheric Mission Support Command. There is one seat per US state and DC. Be the first member in your…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How does a business register as an Official Mission Support Affiliate Agency, and what does it get?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=223",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "A business registers as an Official Mission Support Affiliate Agency for $25 a month or $250 a year. After payment is verified and an admin approves the listing, the agency gets a…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do Mission Support Affiliates earn and redeem AeroCoin points for profile badges?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=224",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "Mission Support Affiliates earn points, counted in AeroCoin, the store credit used across Aerostratospheric. Points can be redeemed for AeroCoin store items that show as badges on…",
+    "hubs": [
+      "space",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "How can a business sponsor a whole stratospheric flight through Operation Canis Major?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=225",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "A business can sponsor a whole stratospheric flight by using the whole launch sponsor tier on the Mission Support page, which leads to an xStork quote. xStork is our balloon…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do Mission Support Affiliates support citizen science and open public data?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=226",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "Mission Support Affiliates support the core mission of Aerostratospheric: a major citizen science movement for open public data and public access to near space and the…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "Mission Support Command FAQ: volunteer terms, dues, disclosure and the newsletter",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=227",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "This FAQ answers the questions people ask most about the Aerostratospheric Mission Support Command. For step by step instructions, use the affiliate how to hub , and read the full…",
+    "hubs": [
+      "space",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is Aerostratospheric Mission Support Command? Name, mission and Operation Canis Major",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=228",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "Aerostratospheric Mission Support Command is the name of our all volunteer grassroots network of Mission Support affiliates, part of Operation Canis Major , often called Project…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Mission Support Command leadership and the quarterly Zoom roll call for State Captains and the Admiral",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=229",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "The Aerostratospheric Mission Support Command has a clear chain of command. At the top are the President of Aerostratospheric, Jeremy David Higgs, and the Vice President of…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "What are Part 101 Subpart D payload mass thresholds?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=23",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Under FAA Part 101 Subpart D, detailed unmanned free balloon requirements depend mainly on payload weight and density. Commonly referenced thresholds include a single package…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How do I share my Mission Support Command rank badge and certificate?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=230",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "Every active Mission Support affiliate in the Aerostratospheric Mission Support Command can share a rank badge and a rank certificate. Each one shows your name, your volunteer…",
+    "hubs": [
+      "space",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "Mission Support Command patches, swag and shipping: what to expect",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=231",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "Mission Support affiliates and Official Mission Support Affiliate Agencies in the Aerostratospheric Mission Support Command receive an Operation Canis Major flight suit patch…",
+    "hubs": [
+      "space",
+      "kb"
+    ]
+  },
+  {
+    "title": "Current members: sign in with your membership login and activate your Mission Support Command profile",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=232",
+    "date": "2026-12-29",
+    "category": "Knowledge Base",
+    "description": "If you already have an Aerostratospheric Mission Support membership, you do not need a second account or password to join the Aerostratospheric Mission Support Command. You can…",
+    "hubs": [
+      "space",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "What are tardigrades (water bears), and why do space researchers study them?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=233",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Tardigrades, widely known as water bears, are microscopic eight-legged invertebrates measuring roughly 0.1 to 1.0 millimeters long. With more than 1,300 described species living…",
+    "hubs": [
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "How does the tardigrade tun state (anhydrobiosis) work?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=234",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "One of the most remarkable survival adaptations in biology is the tardigrade tun state — a reversible form of suspended animation known scientifically as anhydrobiosis…",
+    "hubs": [
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "What happened to tardigrades in low Earth orbit on ESA's FOTON-M3 mission?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=235",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "In September 2007, the European Space Agency's uncrewed FOTON-M3 spacecraft carried the TARDIS (Tardigrades in Space) experiment into low Earth orbit, making tardigrades the first…",
+    "hubs": [
+      "space",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the Dsup protein in tardigrades, and how does it relate to radiation research?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=236",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Ionizing radiation is one of the biggest biological hazards beyond Earth's protective atmosphere. In 2016, researchers studying the genome of the extremotolerant tardigrade…",
+    "hubs": [
+      "data",
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "What are extremophiles, and how do they inform astrobiology?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=237",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Extremophiles are organisms that thrive in physical or chemical environments once thought uninhabitable — boiling hydrothermal vents, saturated salt brines, sub-zero polar ice…",
+    "hubs": [
+      "biologics",
+      "kb"
+    ]
+  },
+  {
+    "title": "How do stratospheric conditions compare with the surface of Mars?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=238",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "At roughly 30 to 35 kilometers above Earth, the middle stratosphere shares striking physical similarities with the surface of Mars — making high-altitude balloons one of the most…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the stratosphere, and why does temperature rise with altitude there?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=239",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "In everyday weather near the ground, climbing higher means getting colder. Once a weather balloon crosses the tropopause into the stratosphere, however, that rule flips: the air…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Are high-altitude balloons safe for airplanes?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=24",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The payload is small, light, and high for only a short part of the flight. There is no public record of a commercial airliner striking a weather balloon. National weather services…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What is the Kármán line, and where does outer space officially begin?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=240",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Earth's atmosphere does not stop at a sharp wall; instead, air thins exponentially with altitude. To establish a consistent boundary for aeronautics and astronautics…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Suborbital vs orbital spaceflight: what is the difference in speed and altitude?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=241",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A common misconception is that entering orbit simply means flying straight up into space. In reality, the defining difference between suborbital and orbital spaceflight is…",
+    "hubs": [
+      "space",
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "What are cosmic rays, and how do they interact with Earth's atmosphere?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=242",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Cosmic rays are high-energy atomic nuclei — mostly protons — traveling through space at nearly the speed of light from supernovae and energetic astrophysical sources across our…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "What are the Van Allen radiation belts, and how does space weather affect satellites?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=243",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Surrounding Earth above low Earth orbit are two vast, doughnut-shaped zones of energetic charged particles trapped by Earth's magnetic field: the Van Allen radiation belts…",
+    "hubs": [
+      "space",
+      "data",
+      "kb"
+    ]
+  },
+  {
+    "title": "Why is an FCC ham radio license required for APRS balloon tracking and space radio?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=244",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "High-altitude weather balloons and amateur space missions frequently transmit live GPS position and sensor telemetry over APRS (144.390 MHz in North America) or communicate with…",
+    "hubs": [
+      "stratosphere",
+      "stem",
+      "kb"
+    ]
+  },
+  {
+    "title": "How to get an FCC Technician ham radio license: FRN, VEC exam, and current fees",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=245",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Earning your entry-level FCC Technician amateur radio license opens the door to 2-meter APRS balloon tracking, local VHF/UHF repeaters, amateur satellites, and ARISS space station…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Licensed ham radio vs license-free ISM and LoRa: choosing the right radio for balloons and mesh",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=246",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Engineers and hobbyists building high-altitude balloon trackers or off-grid community relays often ask whether they need a licensed amateur radio (FCC Part 97) or if license-free…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "Why do consumer GPS chips shut off at high altitude? CoCom limits explained",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=247",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "One of the most common pitfalls in high-altitude balloon telemetry is watching a consumer GPS tracker stop reporting position near 60,000 feet. That cutoff is not a weak satellite…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "How autonomous robotics and AI extend space exploration beyond human reach",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=248",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Human explorers bring irreplaceable curiosity to spaceflight, but extreme radiation, sub-zero temperatures, multi-year travel times, and radio signal delays limit where human…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Asteroids, Comets, Meteors and Meteorites: What's the Difference?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=249",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A bright streak across the night sky is often called a shooting star. It isn't a star at all. Usually, it is the light produced when a small piece of natural debris from space…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "What happens if a high-altitude balloon is punctured?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=25",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "A latex sounding balloon that is damaged usually leaks and descends over many minutes , not in an explosion. Super-pressure and large zero-pressure systems used by professional…",
+    "hubs": [
+      "stratosphere",
+      "kb"
+    ]
+  },
+  {
+    "title": "How Do Astronomers Find Planets Around Other Stars?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=250",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "An exoplanet is a planet outside our solar system. Most known exoplanets orbit other stars, although some, called rogue planets, travel through space without orbiting a star. [1]…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Why Does the Moon Change Shape? Moon Phases Explained",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=251",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "The Moon seems to grow from a thin sliver into a bright circle and then shrink again. Its actual shape stays the same. What changes is how much of its sunlit side we can see from…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "What Causes the Northern and Southern Lights?",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=252",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Auroras are glowing displays of light high in Earth's atmosphere. In the Northern Hemisphere they are called the aurora borealis, or northern lights. In the Southern Hemisphere…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Solar and Lunar Eclipses: How They Differ and How to Watch Safely",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=253",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "An eclipse happens when the Sun, Earth and Moon line up closely enough for one object to cast a shadow on another. The order of the three objects determines which kind of eclipse…",
+    "hubs": [
+      "kb"
+    ]
+  },
+  {
+    "title": "Why Does Earth Have Seasons? Earth's Tilt Explained",
+    "url": "https://www.aerostratospheric.com/contact/knowledgebase.php?article=254",
+    "date": "2026-12-30",
+    "category": "Knowledge Base",
+    "description": "Earth has seasons because its axis of rotation is tilted. As Earth travels around the Sun during the year, first one hemisphere and then the other leans toward the Sun. The…",
+    "hubs": [
+      "kb"
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+name: Daily Content Queue Build & Publish
+
+on:
+  schedule:
+    # Runs daily at 7:00 AM Central Standard Time (13:00 UTC)
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Override target publish date (YYYY-MM-DD, defaults to today in America/Chicago)'
+        required: false
+        default: ''
+      skip_ping:
+        description: 'Build and commit dist/ without pinging aerostratospheric.com'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aerostratospheric-content-publish
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout content-queue repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core curl
+          python3 -m pip install --quiet pillow
+
+      - name: Build dist/ HTML, OG images, RSS/Atom feeds, and manifest
+        env:
+          TARGET_DATE: ${{ github.event.inputs.target_date }}
+        run: |
+          ARGS=()
+          if [ -n "$TARGET_DATE" ]; then ARGS+=(--date "$TARGET_DATE"); fi
+          python3 scripts/build_dist.py "${ARGS[@]}"
+
+      - name: Commit and push updated dist/ to main
+        id: commit
+        run: |
+          git config user.name "Aerostratospheric Content Bot"
+          git config user.email "launchcontrol@aerostratospheric.com"
+          git add dist/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            echo "No changes to dist/ today."
+          else
+            git commit -m "Publish scheduled content for $(date -u +%Y-%m-%d)"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Ping Aerostratospheric pull endpoint
+        if: ${{ github.event.inputs.skip_ping != 'true' }}
+        run: |
+          SHA="${{ steps.commit.outputs.sha }}"
+          echo "Pinging content-pull.php for verified commit $SHA"
+          curl -fsS --max-time 60 "https://www.aerostratospheric.com/api/content-pull.php?sha=${SHA}" || true
+
+      - name: Ping IndexNow for newly published URLs
+        if: ${{ steps.commit.outputs.changed == 'true' && github.event.inputs.skip_ping != 'true' }}
+        run: |
+          python3 scripts/build_dist.py --ping-indexnow
+
+      - name: Upload build summary artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log-${{ github.run_number }}
+          path: dist/build-log.json
+          if-no-files-found: ignore
