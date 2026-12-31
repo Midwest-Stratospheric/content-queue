@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Getting Started with Unified Open Global Weather on Hugging Face | Aerostratospheric</title>
+  <meta name="description" content="How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335."/>
+  <meta name="robots" content="index,follow"/>
+  <link rel="canonical" href="https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html"/>
+  <link rel="alternate" type="application/rss+xml" title="Aerostratospheric RSS Feed" href="https://www.aerostratospheric.com/feed.xml"/>
+  <link rel="alternate" type="application/atom+xml" title="Aerostratospheric Atom Feed" href="https://www.aerostratospheric.com/atom.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="Aerostratospheric Open Data &amp; Telemetry RSS Feed" href="https://www.aerostratospheric.com/feeds/data.xml"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:site_name" content="Aerostratospheric"/>
+  <meta property="og:title" content="Getting Started with Unified Open Global Weather on Hugging Face | Aerostratospheric"/>
+  <meta property="og:description" content="How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335."/>
+  <meta property="og:url" content="https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html"/>
+  <meta property="og:image" content="https://www.aerostratospheric.com/images/og/getting-started-uogw-hugging-face-dataset.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Getting Started with Unified Open Global Weather on Hugging Face by Aerostratospheric"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Getting Started with Unified Open Global Weather on Hugging Face | Aerostratospheric"/>
+  <meta name="twitter:description" content="How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335."/>
+  <meta name="twitter:image" content="https://www.aerostratospheric.com/images/og/getting-started-uogw-hugging-face-dataset.jpg"/>
+  <link href="/favicon.ico?v=balloon1" rel="icon" sizes="any"/>
+  <link href="/favicon.svg?v=balloon1" rel="icon" type="image/svg+xml"/>
+  <link href="/favicon-32x32.png?v=balloon1" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="/favicon-16x16.png?v=balloon1" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="/apple-touch-icon.png?v=balloon1" rel="apple-touch-icon" sizes="180x180"/>
+  <link href="/css/as-explore.css?v=20261230qa" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/js/site-a11y-translate.js?v=20261230search"></script>
+  <style>
+    body { background:#060a14; color:#f1f5f9; font-family:'Inter',system-ui,-apple-system,sans-serif; }
+    .nav-link { font-size:0.8125rem; font-weight:500; color:rgba(255,255,255,0.72); transition:color .15s; white-space:nowrap; }
+    .nav-link:hover { color:#fff; }
+    @keyframes sl-pulse { 0%, 100% { opacity:.55; } 50% { opacity:1; } }
+    .sl-pulse-dot { animation: sl-pulse 3.2s ease-in-out infinite; }
+    .prose-space h2 { font-size:1.5rem; font-weight:700; color:#fff; margin-top:2.25rem; margin-bottom:0.75rem; line-height:1.25; }
+    .prose-space h3 { font-size:1.125rem; font-weight:600; color:#e0f2fe; margin-top:1.5rem; margin-bottom:0.5rem; }
+    .prose-space p { color:rgba(229,231,235,0.88); line-height:1.75; margin-bottom:1rem; font-size:1rem; }
+    .prose-space ul, .prose-space ol { color:rgba(229,231,235,0.86); line-height:1.7; margin:0 0 1.15rem 1.25rem; list-style:disc; }
+    .prose-space li { margin-bottom:0.45rem; }
+    .prose-space a { color:#7dd3fc; text-decoration:underline; text-underline-offset:3px; }
+    .prose-space a:hover { color:#bae6fd; }
+    .prose-space details { border:1px solid rgba(255,255,255,0.12); border-radius:0.75rem; padding:0.9rem 1.1rem; margin-bottom:0.65rem; background:rgba(255,255,255,0.03); }
+    .prose-space summary { cursor:pointer; font-weight:600; color:#fff; list-style:none; }
+    .prose-space summary::-webkit-details-marker { display:none; }
+    .dl-keep{max-width:1100px;margin:2rem auto;padding:1.15rem 1.25rem;border-radius:16px;border:1px solid rgba(125,211,252,.28);background:rgba(15,23,42,.55);color:inherit}
+    .dl-keep h2{font-size:1.1rem;margin:0 0 .45rem;color:#fff;font-weight:700}
+    .dl-keep p{margin:0 0 .7rem;color:rgba(226,232,240,.82);font-size:.92rem;line-height:1.55}
+    .dl-keep ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+    .dl-keep a{display:inline-block;padding:.42rem .8rem;border-radius:999px;border:1px solid rgba(56,189,248,.45);background:rgba(56,189,248,.12);color:#e0f2fe;text-decoration:none;font-size:.82rem;font-weight:600}
+    .dl-keep a:hover{background:rgba(56,189,248,.24)}
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Getting Started with Unified Open Global Weather on Hugging Face", "description": "How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335.", "image": "https://www.aerostratospheric.com/images/og/getting-started-uogw-hugging-face-dataset.jpg", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Aerostratospheric", "url": "https://www.aerostratospheric.com/"}, "publisher": {"@type": "Organization", "name": "Aerostratospheric", "url": "https://www.aerostratospheric.com/", "logo": {"@type": "ImageObject", "url": "https://www.aerostratospheric.com/aero.svg"}}, "mainEntityOfPage": "https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aerostratospheric.com/"}, {"@type": "ListItem", "position": 2, "name": "Open Data & Telemetry", "item": "https://www.aerostratospheric.com/msds-data-hub.html"}, {"@type": "ListItem", "position": 3, "name": "Getting Started with Unified Open Global Weather on Hugging Face", "item": "https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What license governs the Unified Open Global Weather dataset?", "acceptedAnswer": {"@type": "Answer", "text": "UOGW is published under Creative Commons Attribution 4.0 (CC BY 4.0), allowing free research, classroom, and software use with attribution to Aerostratospheric."}}, {"@type": "Question", "name": "How should I cite UOGW in a research paper?", "acceptedAnswer": {"@type": "Answer", "text": "Cite Aerostratospheric Unified Open Global Weather (UOGW) with persistent identifier DOI 10.57967/hf/10335 and the dataset version from [uogw.html](/uogw.html)."}}]}]}</script>
+</head>
+<body>
+<header class="sticky top-0 z-40 border-b border-white/10 bg-[#060a14]/90 backdrop-blur">
+  <div class="aero-header-row max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
+    <div class="flex items-center gap-6 min-w-0">
+      <a class="aero-header-logo-link shrink-0 flex items-center" href="/index.html">
+        <img alt="Aerostratospheric" class="aero-header-logo h-7 w-auto max-w-[190px] object-contain object-left" src="/aero.svg"/>
+      </a>
+      <nav class="hidden md:flex items-center gap-5" aria-label="Primary">
+        <a class="nav-link" href="/aerospace-library.html">Aerospace Library</a>
+        <a class="nav-link" href="/space-library.html">Space Library</a>
+        <a class="nav-link" href="/space-program.html">Space Program</a>
+        <a class="nav-link" href="/msds-data-hub.html">Data Hub</a>
+        <a class="nav-link" href="/traffic.html">ISS Tracker</a>
+        <a class="nav-link" href="/academy/">Academy</a>
+        <a class="nav-link" href="/ebooks.html">eBooks</a>
+      </nav>
+    </div>
+    <div class="flex items-center gap-2.5 shrink-0">
+      <a class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-sky-400/30 bg-sky-500/10 hover:bg-sky-500/20 text-xs font-medium text-sky-200 transition" href="/traffic.html">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 sl-pulse-dot"></span>
+        Live ISS
+      </a>
+      <a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-white/15 bg-white/5 hover:bg-white/10 text-xs font-medium text-white transition" href="/feed.xml">
+        RSS Feed
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-4xl mx-auto px-4 pt-8 pb-16">
+  <div class="mb-4">
+    <a href="/" class="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-300 hover:text-sky-200 transition">&larr; Return Home</a>
+  </div>
+  <nav aria-label="Breadcrumb" class="text-xs text-white/55 mb-5 flex flex-wrap items-center gap-1.5">
+    <a href="/" class="hover:text-white transition">Home</a>
+    <span>/</span>
+    <a href="/msds-data-hub.html" class="hover:text-white transition">Open Data &amp; Telemetry</a>
+    <span>/</span>
+    <span class="text-white/85">Getting Started with Unified Open Global Weather on Hugging Face</span>
+  </nav>
+
+  <header class="mb-8">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-sky-400/30 bg-sky-500/10 text-sky-300 text-xs font-semibold uppercase tracking-wider mb-3">
+      <span class="w-1.5 h-1.5 rounded-full bg-sky-300 sl-pulse-dot"></span>
+      Open Data &amp; Telemetry
+    </div>
+    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">Getting Started with Unified Open Global Weather on Hugging Face</h1>
+    <p class="mt-3 text-base sm:text-lg text-white/75 leading-relaxed">How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335.</p>
+    <div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-white/55">
+      <span>Published by <strong class="text-white/85">Aerostratospheric</strong></span>
+      <span>Published December 31, 2026</span>
+      <span>7 min read</span>
+    </div>
+    <figure class="mt-6 rounded-2xl overflow-hidden border border-white/10 bg-black/40">
+      <img src="/media/launch-reel/launch-blue-payload.webp" alt="Scientific telemetry housing carrying our onboard flight computer system" class="w-full max-h-[420px] object-cover block"/>
+      <figcaption class="px-4 py-2.5 text-xs text-white/60 border-t border-white/10">Scientific telemetry housing carrying our onboard flight computer system</figcaption>
+    </figure>
+  </header>
+
+  <article class="prose-space">
+    <section id="sec-1"><h2>Operational Overview</h2>
+<p>Open atmospheric science depends on transparent, versioned datasets that anyone on Earth can download, verify, and cite. Aerostratospheric maintains Unified Open Global Weather (UOGW) on Hugging Face at <code class="px-1.5 py-0.5 rounded bg-white/10 text-sky-200 text-sm">aerostratospheric/uogw</code> with persistent academic DOI <code class="px-1.5 py-0.5 rounded bg-white/10 text-sky-200 text-sm">10.57967/hf/10335</code> under a CC BY 4.0 license. How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335.</p>
+</section>
+<section id="sec-2"><h2>Engineering and Scientific Context</h2>
+<p>UOGW unifies continuous ground weather observations from Casey, Illinois (39.2992 N, 87.9925 W, elevation 200 meters), hourly fixed radiation station series, and vertical high altitude balloon telemetry from missions such as Project Bloom. Aerostratospheric also participates in NASA GLOBE citizen science under registration <code class="px-1.5 py-0.5 rounded bg-white/10 text-sky-200 text-sm">GO-4VW9B</code> and pairs sky observations with our live <a href="/traffic.html">ISS and aircraft traffic viewer</a>. Developers can query the machine readable catalog through <a href="/api.html">API documentation</a> or browse directly in <a href="/msds-data-hub.html">xDataHub</a>.</p>
+</section>
+<section id="sec-3"><h2>Key Takeaways for Researchers and Teams</h2>
+<ul>
+<li>Repository and DOI: Hugging Face <code class="px-1.5 py-0.5 rounded bg-white/10 text-sky-200 text-sm">aerostratospheric/uogw</code>, citable as DOI <code class="px-1.5 py-0.5 rounded bg-white/10 text-sky-200 text-sm">10.57967/hf/10335</code>.</li>
+<li>Open license: CC BY 4.0 with clear attribution to Aerostratospheric.</li>
+<li>Multi layer coverage: surface meteorology, fixed station radiation, and stratospheric flight profiles.</li>
+<li>Global usability: clean JSON and CSV formats designed for universities, schools, and independent analysts.</li>
+</ul>
+</section>
+<section id="sec-4"><h2>Frequently Asked Questions</h2>
+<details><summary>What license governs the Unified Open Global Weather dataset?</summary><p class='mt-2 mb-0'>UOGW is published under Creative Commons Attribution 4.0 (CC BY 4.0), allowing free research, classroom, and software use with attribution to Aerostratospheric.</p></details>
+<details><summary>How should I cite UOGW in a research paper?</summary><p class='mt-2 mb-0'>Cite Aerostratospheric Unified Open Global Weather (UOGW) with persistent identifier DOI 10.57967/hf/10335 and the dataset version from <a href="/uogw.html">uogw.html</a>.</p></details>
+</section>
+  </article>
+
+  <div class="my-8 rounded-2xl border border-sky-400/30 bg-sky-500/10 p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <div>
+      <p class="m-0 text-xs uppercase tracking-wider text-sky-300 font-semibold">Join Mission Support Command</p>
+      <p class="mt-1 mb-0 text-sm text-white/90">Back open stratospheric data, student launches, and global atmospheric research through Aerostratospheric.</p>
+    </div>
+    <a href="/member/join.php" class="shrink-0 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-semibold text-xs no-underline transition">Join Mission Support</a>
+  </div>
+
+  <aside class="dl-keep" id="related-articles">
+    <h2>Keep Exploring with Aerostratospheric</h2>
+    <p>Connected briefings, live data hubs, open atmospheric records, and Knowledge Base guides.</p>
+    <ul>
+      <li><a href="/msds-data-hub.html">Open Data &amp; Telemetry</a></li>
+      <li><a href="/msds-data-hub.html">Open Data Hub</a></li>
+      <li><a href="/uogw.html">UOGW Atmospheric Dataset</a></li>
+      <!-- AERO-RELATED-LINKS -->
+    </ul>
+  </aside>
+</main>
+
+<footer class="border-t border-white/10 bg-[#050810] py-12 mt-16">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+    <div>
+      <img alt="Aerostratospheric" class="h-6 w-auto mb-3" src="/aero.svg"/>
+      <p class="text-xs text-white/55 leading-relaxed">Aerostratospheric Incorporated operates high altitude balloon missions, open atmospheric data commons, and global STEM research programs.</p>
+    </div>
+    <div>
+      <p class="text-[10px] uppercase tracking-widest text-white/35 mb-3">Data &amp; Research</p>
+      <ul class="space-y-2 text-xs text-white/55">
+        <li><a class="hover:text-white transition" href="/uogw.html">UOGW Open Data</a></li>
+        <li><a class="hover:text-white transition" href="/msds-data-hub.html">Open Data Hub</a></li>
+        <li><a class="hover:text-white transition" href="/flights.html">High Altitude Flights</a></li>
+        <li><a class="hover:text-white transition" href="/radiation.html">Ground Radiation Station</a></li>
+        <li><a class="hover:text-white transition" href="/xbionexus-tardigrade-research.html">xBioNexus Research</a></li>
+        <li><a class="hover:text-white transition" href="/ham-radio-hub.html">Ham Radio &amp; APRS</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-[10px] uppercase tracking-widest text-white/35 mb-3">Tools &amp; Learning</p>
+      <ul class="space-y-2 text-xs text-white/55">
+        <li><a class="hover:text-white transition" href="/stratosphere-engineering-hub.html">Stratosphere Engineering Hub</a></li>
+        <li><a class="hover:text-white transition" href="/academy/">Aerostratospheric Academy</a></li>
+        <li><a class="hover:text-white transition" href="/ebooks.html">Field Manuals &amp; eBooks</a></li>
+        <li><a class="hover:text-white transition" href="/traffic.html">Live ISS &amp; Aircraft Tracker</a></li>
+        <li><a class="hover:text-white transition" href="/space-archive/">Space Archive</a></li>
+        <li><a class="hover:text-white transition" href="/feed.xml">RSS Feed</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-[10px] uppercase tracking-widest text-white/35 mb-3">Programs &amp; Community</p>
+      <ul class="space-y-2 text-xs text-white/55">
+        <li><a class="hover:text-white transition" href="/space-program.html">Space Program</a></li>
+        <li><a class="hover:text-white transition" href="/xprototypes.html">xPrototypes</a></li>
+        <li><a class="hover:text-white transition" href="/operation-canis-major.html">Operation Canis Major</a></li>
+        <li><a class="hover:text-white transition" href="/contact/knowledgebase.php">Knowledge Base</a></li>
+        <li><a class="hover:text-white transition" href="/community.php">Mission Support Community</a></li>
+        <li><a class="hover:text-white transition" href="/privacy-safety.html">Privacy &amp; Safety</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="/site-widgets.js?v=20261201hide"></script>
+<script src="/cookie-notice.js?v=20261112-0850"></script>
+<script src="/account-nav.js?v=20261230logo"></script>
+</body>
+</html>

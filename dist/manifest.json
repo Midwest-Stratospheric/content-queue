@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "target_date": "2026-12-31",
+  "generated_utc": "2026-12-31T22:08:08Z",
+  "articles": [
+    {
+      "slug": "project-bloom-ascent-profile-round-rock-texas",
+      "title": "Project Bloom Stratospheric Ascent Profile from Round Rock Texas",
+      "description": "How Project Bloom climbed from Round Rock, Texas to 30,089 meters (98,717 feet) on November 19, 2026 while our onboard flight computer system logged continuous pressure, temperature, and GPS altitude.",
+      "hub": "stratosphere",
+      "hub_label": "Stratosphere & Flight Ops",
+      "search_cat": "Stratosphere",
+      "publish_date": "2026-12-31",
+      "tags": [
+        "project bloom",
+        "xstork",
+        "telemetry",
+        "stratosphere",
+        "round rock texas"
+      ]
+    },
+    {
+      "slug": "getting-started-uogw-hugging-face-dataset",
+      "title": "Getting Started with Unified Open Global Weather on Hugging Face",
+      "description": "How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335.",
+      "hub": "data",
+      "hub_label": "Open Data & Telemetry",
+      "search_cat": "Open Data",
+      "publish_date": "2026-12-31",
+      "tags": [
+        "uogw",
+        "open data",
+        "hugging face",
+        "doi",
+        "atmospheric science"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "project-bloom-ascent-profile-round-rock-texas.html",
+      "type": "article",
+      "sha256": "01e5827524e09dedafdfa0cbd7115b12720e27812e8e9907049ab61520212e63",
+      "bytes": 18705
+    },
+    {
+      "path": "images/og/project-bloom-ascent-profile-round-rock-texas.jpg",
+      "type": "og",
+      "sha256": "b8a45cd90fbd3eb44f2bc7ebefc2998c7cb49aa6c46e4a1b51269d46b10a50f0",
+      "bytes": 86029
+    },
+    {
+      "path": "getting-started-uogw-hugging-face-dataset.html",
+      "type": "article",
+      "sha256": "93bc35e095ec4952b9c32d1cff3c7b7a69895ba9654c2826914355a3f72daa98",
+      "bytes": 18368
+    },
+    {
+      "path": "images/og/getting-started-uogw-hugging-face-dataset.jpg",
+      "type": "og",
+      "sha256": "af3e657b6f6e105df80799c943567b67bd0ba57077f00218cc913dcb554a10e1",
+      "bytes": 76570
+    },
+    {
+      "path": "feed.xml",
+      "type": "feed",
+      "sha256": "41b4e1d9b31aebc22fac52dbb8ddff4adb9f6e7b4267e5289b6e220a660adfbd",
+      "bytes": 38522
+    },
+    {
+      "path": "atom.xml",
+      "type": "feed",
+      "sha256": "174868c31c23e17af4e167a12182ba4bb7c7d3cf35d2d0fa82043d9298fb9b86",
+      "bytes": 32798
+    },
+    {
+      "path": "feeds/stratosphere.xml",
+      "type": "feed",
+      "sha256": "68c5c4d1c88e04091c8f5fe5c75cc844c405c7efa90e7eb4c0aa4ecbeea7391e",
+      "bytes": 25952
+    },
+    {
+      "path": "feeds/data.xml",
+      "type": "feed",
+      "sha256": "2f2d2b29f1c20cf9308942d422471a577bf063379c538877470d352b921fa0ca",
+      "bytes": 25692
+    },
+    {
+      "path": "feeds/space.xml",
+      "type": "feed",
+      "sha256": "847684f9bbc0bb4198d3b531c0c10d2a6f3b3b8c2814dd5dda04d225f192d969",
+      "bytes": 25632
+    },
+    {
+      "path": "feeds/biologics.xml",
+      "type": "feed",
+      "sha256": "4e181126a4e2c4c457277fcba022dcdf41191950e3baeb50c2e2eb8084f5598d",
+      "bytes": 10467
+    },
+    {
+      "path": "feeds/stem.xml",
+      "type": "feed",
+      "sha256": "1c2f3cef009596055a5af824d8053c94fd550bc36c10a226565eeac9d39a82b9",
+      "bytes": 23465
+    },
+    {
+      "path": "feeds/kb.xml",
+      "type": "feed",
+      "sha256": "6adda114f0f4cbced09aa7cf2e516a89dff187c994f2d564d2325e4b87081ab8",
+      "bytes": 25691
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Aerostratospheric | High Altitude Science, Space &amp; Open Data</title>
+  <subtitle>Stratospheric research, open atmospheric datasets, space program updates, and STEM field guides.</subtitle>
+  <link href="https://www.aerostratospheric.com/"/>
+  <link href="https://www.aerostratospheric.com/atom.xml" rel="self" type="application/atom+xml"/>
+  <id>https://www.aerostratospheric.com/atom.xml</id>
+  <updated>2026-12-31T22:08:08Z</updated>
+  <author><name>Aerostratospheric</name></author>
+  <entry>
+    <title>Project Bloom Stratospheric Ascent Profile from Round Rock Texas</title>
+    <link href="https://www.aerostratospheric.com/project-bloom-ascent-profile-round-rock-texas.html"/>
+    <id>https://www.aerostratospheric.com/project-bloom-ascent-profile-round-rock-texas.html</id>
+    <updated>2026-12-31T13:00:00Z</updated>
+    <summary>How Project Bloom climbed from Round Rock, Texas to 30,089 meters (98,717 feet) on November 19, 2026 while our onboard flight computer system logged continuous pressure, temperature, and GPS altitude.</summary>
+  </entry>
+  <entry>
+    <title>Getting Started with Unified Open Global Weather on Hugging Face</title>
+    <link href="https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html"/>
+    <id>https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html</id>
+    <updated>2026-12-31T13:00:00Z</updated>
+    <summary>How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335.</summary>
+  </entry>
+  <entry>
+    <title>APRS Flight Tracking and Amateur Radio Telemetry Guide</title>
+    <link href="https://www.aerostratospheric.com/aprs-flight-tracking-and-amateur-radio-telemetry-guide.html"/>
+    <id>https://www.aerostratospheric.com/aprs-flight-tracking-and-amateur-radio-telemetry-guide.html</id>
+    <updated>2026-12-31T13:00:00Z</updated>
+    <summary>Authoritative Aerostratospheric guide to tracking high-altitude balloons with VHF APRS: altitude-switched paths, iGates, payload dipole antennas, GPS flight mode, chase stations…</summary>
+  </entry>
+  <entry>
+    <title>Why Does Earth Have Seasons? Earth&#x27;s Tilt Explained</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=254"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=254</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Earth has seasons because its axis of rotation is tilted. As Earth travels around the Sun during the year, first one hemisphere and then the other leans toward the Sun. The…</summary>
+  </entry>
+  <entry>
+    <title>Solar and Lunar Eclipses: How They Differ and How to Watch Safely</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=253"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=253</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>An eclipse happens when the Sun, Earth and Moon line up closely enough for one object to cast a shadow on another. The order of the three objects determines which kind of eclipse…</summary>
+  </entry>
+  <entry>
+    <title>What Causes the Northern and Southern Lights?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=252"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=252</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Auroras are glowing displays of light high in Earth&#x27;s atmosphere. In the Northern Hemisphere they are called the aurora borealis, or northern lights. In the Southern Hemisphere…</summary>
+  </entry>
+  <entry>
+    <title>Why Does the Moon Change Shape? Moon Phases Explained</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=251"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=251</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The Moon seems to grow from a thin sliver into a bright circle and then shrink again. Its actual shape stays the same. What changes is how much of its sunlit side we can see from…</summary>
+  </entry>
+  <entry>
+    <title>How Do Astronomers Find Planets Around Other Stars?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=250"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=250</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>An exoplanet is a planet outside our solar system. Most known exoplanets orbit other stars, although some, called rogue planets, travel through space without orbiting a star. [1]…</summary>
+  </entry>
+  <entry>
+    <title>What happens if a high-altitude balloon is punctured?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=25"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=25</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A latex sounding balloon that is damaged usually leaks and descends over many minutes , not in an explosion. Super-pressure and large zero-pressure systems used by professional…</summary>
+  </entry>
+  <entry>
+    <title>Asteroids, Comets, Meteors and Meteorites: What&#x27;s the Difference?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=249"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=249</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A bright streak across the night sky is often called a shooting star. It isn&#x27;t a star at all. Usually, it is the light produced when a small piece of natural debris from space…</summary>
+  </entry>
+  <entry>
+    <title>How autonomous robotics and AI extend space exploration beyond human reach</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=248"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=248</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Human explorers bring irreplaceable curiosity to spaceflight, but extreme radiation, sub-zero temperatures, multi-year travel times, and radio signal delays limit where human…</summary>
+  </entry>
+  <entry>
+    <title>Why do consumer GPS chips shut off at high altitude? CoCom limits explained</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=247"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=247</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>One of the most common pitfalls in high-altitude balloon telemetry is watching a consumer GPS tracker stop reporting position near 60,000 feet. That cutoff is not a weak satellite…</summary>
+  </entry>
+  <entry>
+    <title>Licensed ham radio vs license-free ISM and LoRa: choosing the right radio for balloons and mesh</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=246"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=246</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Engineers and hobbyists building high-altitude balloon trackers or off-grid community relays often ask whether they need a licensed amateur radio (FCC Part 97) or if license-free…</summary>
+  </entry>
+  <entry>
+    <title>How to get an FCC Technician ham radio license: FRN, VEC exam, and current fees</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=245"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=245</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Earning your entry-level FCC Technician amateur radio license opens the door to 2-meter APRS balloon tracking, local VHF/UHF repeaters, amateur satellites, and ARISS space station…</summary>
+  </entry>
+  <entry>
+    <title>Why is an FCC ham radio license required for APRS balloon tracking and space radio?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=244"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=244</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>High-altitude weather balloons and amateur space missions frequently transmit live GPS position and sensor telemetry over APRS (144.390 MHz in North America) or communicate with…</summary>
+  </entry>
+  <entry>
+    <title>What are the Van Allen radiation belts, and how does space weather affect satellites?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=243"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=243</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Surrounding Earth above low Earth orbit are two vast, doughnut-shaped zones of energetic charged particles trapped by Earth&#x27;s magnetic field: the Van Allen radiation belts…</summary>
+  </entry>
+  <entry>
+    <title>What are cosmic rays, and how do they interact with Earth&#x27;s atmosphere?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=242"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=242</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Cosmic rays are high-energy atomic nuclei — mostly protons — traveling through space at nearly the speed of light from supernovae and energetic astrophysical sources across our…</summary>
+  </entry>
+  <entry>
+    <title>Suborbital vs orbital spaceflight: what is the difference in speed and altitude?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=241"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=241</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A common misconception is that entering orbit simply means flying straight up into space. In reality, the defining difference between suborbital and orbital spaceflight is…</summary>
+  </entry>
+  <entry>
+    <title>What is the Kármán line, and where does outer space officially begin?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=240"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=240</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Earth&#x27;s atmosphere does not stop at a sharp wall; instead, air thins exponentially with altitude. To establish a consistent boundary for aeronautics and astronautics…</summary>
+  </entry>
+  <entry>
+    <title>Are high-altitude balloons safe for airplanes?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=24"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=24</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The payload is small, light, and high for only a short part of the flight. There is no public record of a commercial airliner striking a weather balloon. National weather services…</summary>
+  </entry>
+  <entry>
+    <title>What is the stratosphere, and why does temperature rise with altitude there?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=239"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=239</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>In everyday weather near the ground, climbing higher means getting colder. Once a weather balloon crosses the tropopause into the stratosphere, however, that rule flips: the air…</summary>
+  </entry>
+  <entry>
+    <title>How do stratospheric conditions compare with the surface of Mars?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=238"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=238</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>At roughly 30 to 35 kilometers above Earth, the middle stratosphere shares striking physical similarities with the surface of Mars — making high-altitude balloons one of the most…</summary>
+  </entry>
+  <entry>
+    <title>What are extremophiles, and how do they inform astrobiology?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=237"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=237</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Extremophiles are organisms that thrive in physical or chemical environments once thought uninhabitable — boiling hydrothermal vents, saturated salt brines, sub-zero polar ice…</summary>
+  </entry>
+  <entry>
+    <title>What is the Dsup protein in tardigrades, and how does it relate to radiation research?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=236"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=236</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Ionizing radiation is one of the biggest biological hazards beyond Earth&#x27;s protective atmosphere. In 2016, researchers studying the genome of the extremotolerant tardigrade…</summary>
+  </entry>
+  <entry>
+    <title>What happened to tardigrades in low Earth orbit on ESA&#x27;s FOTON-M3 mission?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=235"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=235</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>In September 2007, the European Space Agency&#x27;s uncrewed FOTON-M3 spacecraft carried the TARDIS (Tardigrades in Space) experiment into low Earth orbit, making tardigrades the first…</summary>
+  </entry>
+  <entry>
+    <title>How does the tardigrade tun state (anhydrobiosis) work?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=234"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=234</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>One of the most remarkable survival adaptations in biology is the tardigrade tun state — a reversible form of suspended animation known scientifically as anhydrobiosis…</summary>
+  </entry>
+  <entry>
+    <title>What are tardigrades (water bears), and why do space researchers study them?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=233"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=233</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Tardigrades, widely known as water bears, are microscopic eight-legged invertebrates measuring roughly 0.1 to 1.0 millimeters long. With more than 1,300 described species living…</summary>
+  </entry>
+  <entry>
+    <title>What are Part 101 Subpart D payload mass thresholds?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=23"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=23</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Under FAA Part 101 Subpart D, detailed unmanned free balloon requirements depend mainly on payload weight and density. Commonly referenced thresholds include a single package…</summary>
+  </entry>
+  <entry>
+    <title>What is 14 CFR Part 101 for unmanned free balloons?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=22"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=22</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>14 CFR Part 101 is the Federal Aviation Regulation covering moored balloons, kites, amateur rockets, and unmanned free balloons. For HAB operators, Subpart D is the key section…</summary>
+  </entry>
+  <entry>
+    <title>Which FAA Part 101 rules apply to weather balloons, and when?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=219"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=219</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>In the United States, the FAA rules for balloons, kites, amateur rockets and unmanned free balloons are in 14 CFR Part 101. Not every small balloon falls under every part of these…</summary>
+  </entry>
+  <entry>
+    <title>What are the go or no go weather criteria for a weather balloon launch?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=218"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=218</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A go or no go decision decides whether a launch goes ahead, is delayed, or is canceled. Good teams set their criteria in writing before launch day, so the decision is based on…</summary>
+  </entry>
+  <entry>
+    <title>How do you publish weather balloon data with a DOI on Zenodo?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=217"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=217</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Publishing your balloon data openly lets others find, check and reuse it. A DOI, or Digital Object Identifier, gives the dataset a permanent link that people can cite. Zenodo is a…</summary>
+  </entry>
+  <entry>
+    <title>How do you estimate wind from GPS drift on a weather balloon flight?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=216"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=216</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A free balloon drifts with the wind, so the change in its GPS position over time gives an estimate of the wind at that height. The National Weather Service notes that tracking a…</summary>
+  </entry>
+  <entry>
+    <title>How do you calculate lapse rate from weather balloon data?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=215"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=215</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The lapse rate describes how temperature changes with height. It is one of the most useful numbers you can calculate from a balloon flight, because it shows where the atmosphere…</summary>
+  </entry>
+  <entry>
+    <title>How do you clean a weather balloon flight CSV before analysis?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=214"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=214</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Cleaning means finding and handling problems in flight data without hiding them. A clean file makes profiles, lapse rates and wind estimates more reliable. The key rule is simple…</summary>
+  </entry>
+  <entry>
+    <title>What recovery gear should a weather balloon chase team pack?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=213"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=213</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Recovery can take the team far from the launch site, into fields, woods or rural roads, sometimes late in the day. Packing the right gear before launch makes the search safer and…</summary>
+  </entry>
+  <entry>
+    <title>How do you plan a weather balloon chase route?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=212"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=212</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A chase route is the plan for getting the recovery team close to the payload after it lands. A good route starts from the predicted landing area, follows roads the team can drive…</summary>
+  </entry>
+  <entry>
+    <title>How do APRS, LoRa and satellite trackers compare for weather balloon recovery?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=211"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=211</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>No single tracker works everywhere. Radio links depend on range, terrain and receivers, and satellite devices depend on coverage and service plans. That is why many balloon teams…</summary>
+  </entry>
+  <entry>
+    <title>How do you set timestamps on weather balloon flight data?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=210"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=210</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Every reading from a balloon flight needs a time. Time links a temperature reading to an altitude, a GPS position to a wind estimate, and a camera frame to a moment in the flight…</summary>
+  </entry>
+  <entry>
+    <title>Is flying a high-altitude balloon legal in the United States?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=21"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=21</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Yes, when flown under the rules that apply. In the United States, unmanned free balloons are covered by 14 CFR Part 101 . The detailed Subpart D requirements depend mainly on…</summary>
+  </entry>
+  <entry>
+    <title>What sample rate should a weather balloon data logger use?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=209"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=209</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Sample rate is how often a data logger records a reading. There is no single right answer for every flight. The best rate depends on how much detail your research question needs…</summary>
+  </entry>
+  <entry>
+    <title>How do you calibrate a temperature sensor for a weather balloon flight?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=208"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=208</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Calibration means comparing a sensor with a known reference and recording the difference. A full laboratory calibration needs reference equipment, but every balloon team can run…</summary>
+  </entry>
+  <entry>
+    <title>How do you keep a chain of custody for weather balloon samples and flight data?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=207"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=207</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Chain of custody means being able to show where a sample or data file has been, who handled it, and when, from the moment it is collected until it is archived or analyzed. It…</summary>
+  </entry>
+  <entry>
+    <title>What team roles does a weather balloon research flight need?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=206"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=206</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A weather balloon launch has many small jobs happening at once. Someone is filling the balloon, someone is checking sensors, someone is watching the tracker, and someone needs to…</summary>
+  </entry>
+  <entry>
+    <title>How do you plan a weather balloon research flight from question to flight plan?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=205"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=205</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A weather balloon research flight starts with a question, not with the balloon. When the question is clear, every later choice gets easier: which sensors to fly, how high to go…</summary>
+  </entry>
+  <entry>
+    <title>How to choose a weather balloon launch site: airspace, FAA Part 101 basics and recovery</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=204"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=204</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Choosing a weather balloon launch site means thinking about the launch itself and about the whole flight. The site needs open ground, safe airspace, workable weather and a…</summary>
+  </entry>
+  <entry>
+    <title>Why launch balloons from Antarctica? NASA long duration balloons at McMurdo Station</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=203"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=203</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Antarctica might seem like a hard place to launch a balloon, but it is one of the best places in the world for very long flights. NASA launches long duration scientific balloons…</summary>
+  </entry>
+  <entry>
+    <title>What is NASA&#x27;s Columbia Scientific Balloon Facility in Palestine, Texas?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=202"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=202</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The Columbia Scientific Balloon Facility, often shortened to CSBF, is NASA&#x27;s scientific balloon facility in Palestine, Texas. It is the home base for much of NASA&#x27;s balloon work…</summary>
+  </entry>
+  <entry>
+    <title>How Aerostratospheric picks a launch site in Illinois: Birds, Casey and recovery planning</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=201"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=201</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A good balloon launch site is mostly about what happens after release. The balloon climbs for an hour or two, drifts with the wind, bursts high in the stratosphere, and the…</summary>
+  </entry>
+  <entry>
+    <title>Where are scientific balloons launched around the world? Balloon launch sites map and facilities</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=200"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=200</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Scientific balloons fly from a small number of dedicated launch sites spread across every inhabited continent and Antarctica. Each site is chosen for the same basic reasons…</summary>
+  </entry>
+  <entry>
+    <title>What sensors does X2Griffon measure on a HAB flight?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=20"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=20</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>On X2Griffon, Aerostratospheric records: GPS position (including Maidenhead grid) Altitude and 3-D velocity Fast-response temperature profile Dual-sensor humidity with active…</summary>
+  </entry>
+  <entry>
+    <title>Where does Aerostratospheric operate?</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=2"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=2</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Aerostratospheric headquarters correspondence is at 801 S West St, Suite 101, Olney, IL 62450 . Launch operations in Illinois are based at our Launch Site &amp; Environmental Research…</summary>
+  </entry>
+  <entry>
+    <title>What happens when the ISS retires? Deorbit plans and the commercial space stations that follow</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=199"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=199</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The International Space Station (ISS) will not stay in orbit forever. NASA and its partners plan to end station operations and bring the ISS down in a controlled deorbit over a…</summary>
+  </entry>
+  <entry>
+    <title>What science happens on the ISS? Microgravity research, Earth observation and atmosphere studies</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=198"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=198</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The International Space Station (ISS) is a working laboratory in orbit. Crews from the partner agencies live and work there, running experiments that cannot be done the same way…</summary>
+  </entry>
+  <entry>
+    <title>How to contact the ISS by ham radio: ARISS frequencies and basics</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=197"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=197</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>Licensed amateur radio operators, often called hams, can listen to and sometimes talk with the International Space Station (ISS). The program that makes this possible is ARISS…</summary>
+  </entry>
+  <entry>
+    <title>How to spot the ISS from Illinois and the Midwest: seeing the International Space Station</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=196"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=196</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>You can see the International Space Station (ISS) from Illinois and anywhere else in the Midwest with your bare eyes. It looks like a bright, steady point of light that moves…</summary>
+  </entry>
+  <entry>
+    <title>How high is the ISS compared with a weather balloon? ISS altitude vs weather balloon altitude</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=195"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=195</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>The International Space Station (ISS) orbits at an average altitude of about 420 km (about 260 miles) above Earth. A weather balloon usually bursts somewhere between about 27 km…</summary>
+  </entry>
+  <entry>
+    <title>St. Michael: Aerostratospheric suborbital shuttle piloted by a humanoid robot, two-stage architecture and prototype roadmap</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=194"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=194</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>St. Michael is a suborbital rocket ship piloted by a humanoid robot, for the Aerostratospheric Space Program. It is a rockoon: a large helium balloon acts as Stage 1 and lifts the…</summary>
+  </entry>
+  <entry>
+    <title>What is a rockoon? How two-stage balloon-to-rocket launches work toward the Kármán line</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=193"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=193</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>A rockoon is a rocket that is carried up by a balloon before it is fired. The name joins &quot;rocket&quot; and &quot;balloon&quot;. The balloon lifts the rocket above most of the atmosphere before…</summary>
+  </entry>
+  <entry>
+    <title>MeshCore RF line-of-sight: how elevation and high-altitude relays extend 915 MHz LoRa range</title>
+    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=192"/>
+    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=192</id>
+    <updated>2026-12-30T13:00:00Z</updated>
+    <summary>MeshCore line-of-sight is the main factor behind 915 MHz LoRa range. These signals travel mostly in straight lines, so a repeater that sits higher, above trees, buildings and the…</summary>
+  </entry>
+</feed>

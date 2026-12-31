@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aerostratospheric Open Data &amp; UOGW Feed</title>
+    <link>https://www.aerostratospheric.com/msds-data-hub.html</link>
+    <description>Unified Open Global Weather (UOGW), xDataHub, xPlorer, ground weather, and radiation station records.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 31 Dec 2026 22:08:08 +0000</lastBuildDate>
+    <atom:link href="https://www.aerostratospheric.com/feeds/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Getting Started with Unified Open Global Weather on Hugging Face</title>
+      <link>https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Open Data &amp; Telemetry</category>
+      <description>How researchers, educators, and developers access the Unified Open Global Weather dataset at Hugging Face aerostratospheric/uogw under DOI 10.57967/hf/10335.</description>
+    </item>
+    <item>
+      <title>What are the Van Allen radiation belts, and how does space weather affect satellites?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=243</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=243</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Surrounding Earth above low Earth orbit are two vast, doughnut-shaped zones of energetic charged particles trapped by Earth&#x27;s magnetic field: the Van Allen radiation belts…</description>
+    </item>
+    <item>
+      <title>What is the Dsup protein in tardigrades, and how does it relate to radiation research?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=236</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=236</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Ionizing radiation is one of the biggest biological hazards beyond Earth&#x27;s protective atmosphere. In 2016, researchers studying the genome of the extremotolerant tardigrade…</description>
+    </item>
+    <item>
+      <title>Which FAA Part 101 rules apply to weather balloons, and when?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=219</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=219</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>In the United States, the FAA rules for balloons, kites, amateur rockets and unmanned free balloons are in 14 CFR Part 101. Not every small balloon falls under every part of these…</description>
+    </item>
+    <item>
+      <title>What are the go or no go weather criteria for a weather balloon launch?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=218</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=218</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>A go or no go decision decides whether a launch goes ahead, is delayed, or is canceled. Good teams set their criteria in writing before launch day, so the decision is based on…</description>
+    </item>
+    <item>
+      <title>How do you publish weather balloon data with a DOI on Zenodo?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=217</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=217</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Publishing your balloon data openly lets others find, check and reuse it. A DOI, or Digital Object Identifier, gives the dataset a permanent link that people can cite. Zenodo is a…</description>
+    </item>
+    <item>
+      <title>How do you estimate wind from GPS drift on a weather balloon flight?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=216</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=216</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>A free balloon drifts with the wind, so the change in its GPS position over time gives an estimate of the wind at that height. The National Weather Service notes that tracking a…</description>
+    </item>
+    <item>
+      <title>How do you calculate lapse rate from weather balloon data?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=215</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=215</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The lapse rate describes how temperature changes with height. It is one of the most useful numbers you can calculate from a balloon flight, because it shows where the atmosphere…</description>
+    </item>
+    <item>
+      <title>How do you clean a weather balloon flight CSV before analysis?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=214</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=214</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Cleaning means finding and handling problems in flight data without hiding them. A clean file makes profiles, lapse rates and wind estimates more reliable. The key rule is simple…</description>
+    </item>
+    <item>
+      <title>What recovery gear should a weather balloon chase team pack?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=213</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=213</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Recovery can take the team far from the launch site, into fields, woods or rural roads, sometimes late in the day. Packing the right gear before launch makes the search safer and…</description>
+    </item>
+    <item>
+      <title>How do you plan a weather balloon chase route?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=212</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=212</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>A chase route is the plan for getting the recovery team close to the payload after it lands. A good route starts from the predicted landing area, follows roads the team can drive…</description>
+    </item>
+    <item>
+      <title>How do APRS, LoRa and satellite trackers compare for weather balloon recovery?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=211</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=211</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>No single tracker works everywhere. Radio links depend on range, terrain and receivers, and satellite devices depend on coverage and service plans. That is why many balloon teams…</description>
+    </item>
+    <item>
+      <title>How do you set timestamps on weather balloon flight data?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=210</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=210</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Every reading from a balloon flight needs a time. Time links a temperature reading to an altitude, a GPS position to a wind estimate, and a camera frame to a moment in the flight…</description>
+    </item>
+    <item>
+      <title>What sample rate should a weather balloon data logger use?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=209</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=209</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Sample rate is how often a data logger records a reading. There is no single right answer for every flight. The best rate depends on how much detail your research question needs…</description>
+    </item>
+    <item>
+      <title>How do you calibrate a temperature sensor for a weather balloon flight?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=208</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=208</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Calibration means comparing a sensor with a known reference and recording the difference. A full laboratory calibration needs reference equipment, but every balloon team can run…</description>
+    </item>
+    <item>
+      <title>How do you keep a chain of custody for weather balloon samples and flight data?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=207</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=207</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Chain of custody means being able to show where a sample or data file has been, who handled it, and when, from the moment it is collected until it is archived or analyzed. It…</description>
+    </item>
+    <item>
+      <title>What team roles does a weather balloon research flight need?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=206</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=206</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>A weather balloon launch has many small jobs happening at once. Someone is filling the balloon, someone is checking sensors, someone is watching the tracker, and someone needs to…</description>
+    </item>
+    <item>
+      <title>How do you plan a weather balloon research flight from question to flight plan?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=205</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=205</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>A weather balloon research flight starts with a question, not with the balloon. When the question is clear, every later choice gets easier: which sensors to fly, how high to go…</description>
+    </item>
+    <item>
+      <title>How to choose a weather balloon launch site: airspace, FAA Part 101 basics and recovery</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=204</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=204</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Choosing a weather balloon launch site means thinking about the launch itself and about the whole flight. The site needs open ground, safe airspace, workable weather and a…</description>
+    </item>
+    <item>
+      <title>How high is the ISS compared with a weather balloon? ISS altitude vs weather balloon altitude</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=195</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=195</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The International Space Station (ISS) orbits at an average altitude of about 420 km (about 260 miles) above Earth. A weather balloon usually bursts somewhere between about 27 km…</description>
+    </item>
+    <item>
+      <title>What does the Casey ground weather station do?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=18</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=18</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The Casey ground station is a continuous personal weather station that contributes to NASA GLOBE . It gives every flight a surface reference—the bottom of the profile that the…</description>
+    </item>
+    <item>
+      <title>Launching a weather balloon in wind: crew roles and hand release</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=175</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=175</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Launching a weather balloon in wind takes a briefed crew, a clear downwind path and a calm release. Wind pushes the balloon sideways as it climbs, and gusts can swing the payload…</description>
+    </item>
+    <item>
+      <title>Weather balloon inflation rig: regulators, fill hoses and nozzles</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=174</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=174</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>A weather balloon inflation rig is the set of equipment used to fill a latex balloon with helium in a controlled way. It usually includes a secured cylinder, a helium regulator, a…</description>
+    </item>
+    <item>
+      <title>How to rig an inline parachute for weather balloons</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=172</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=172</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>To rig an inline parachute for a weather balloon, place it in the flight line with the apex, the top of the canopy, facing the balloon. Tie the neck line to the apex loop, gather…</description>
+    </item>
+    <item>
+      <title>Helium vs hydrogen for weather balloons: lift, cost and gas safety</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=171</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=171</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>In the helium vs hydrogen question for weather balloons, hydrogen lifts a little more per cubic meter and often costs less, but it is flammable. Helium lifts slightly less and is…</description>
+    </item>
+    <item>
+      <title>How to calculate free lift, neck lift and ascent rate for a weather balloon</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=170</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=170</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>To calculate free lift, start with the neck lift, the upward pull measured at the balloon neck, and subtract the weight of everything hanging under the balloon. Free lift is the…</description>
+    </item>
+    <item>
+      <title>Weather balloon knots, cordage and swivels: a flight line rigging guide</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=169</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=169</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Weather balloon knots hold the flight line together from the balloon neck to the payload. The right cord, knots that stay tied under a sudden jerk, and a swivel that stops the…</description>
+    </item>
+    <item>
+      <title>Citizen science weather observations: how volunteers help atmospheric science</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=168</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=168</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Citizen science weather observations are measurements made by volunteers, schools and community groups, often with a home or school weather station, and shared openly so others…</description>
+    </item>
+    <item>
+      <title>Weather instruments explained: thermometers, hygrometers, barometers and anemometers</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=167</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=167</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Weather instruments measure the state of the air around us. A thermometer measures temperature, a hygrometer measures humidity, a barometer measures air pressure, and an…</description>
+    </item>
+    <item>
+      <title>Our locations: Olney, xBioNexus in Birds, the Casey weather station, and New Mexico</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=158</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=158</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Aerostratospheric operates from locations across the country. The Our Locations page describes four sites: our Corporate Office in Olney, Illinois, our Launch Site and…</description>
+    </item>
+    <item>
+      <title>Ground level radiation and Geiger counting at the Casey station</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=151</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=151</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Aerostratospheric runs a fixed Geiger counter at our ground station in Casey, Illinois, and publishes its readings as open data. The Casey radiation page shows how much natural…</description>
+    </item>
+    <item>
+      <title>The public UOGW data API: catalogs, daily packages, and citation</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=144</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=144</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The Unified Open Global Weather data commons, called UOGW, is curated by Aerostratospheric and can be read by people in a browser or by scripts and apps. The machine side is…</description>
+    </item>
+    <item>
+      <title>xPlorer: saved cities, graphs, forecasts, and STEM certificates</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=143</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=143</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>xPlorer is Aerostratospheric&#x27;s free signed-in workspace for cities, graphs, forecasts, models, and STEM learning. It is not the live balloon map. It is a personal data board where…</description>
+    </item>
+    <item>
+      <title>xDataHub: free weather, radar, radiation widgets, and open data</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=135</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=135</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>xDataHub is Aerostratospheric&#x27;s free, public open data board, where readings from our own ground sensors in Casey, Illinois sit next to public weather, radar, and satellite layers…</description>
+    </item>
+    <item>
+      <title>Is a high-altitude balloon the same as a weather balloon?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=12</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=12</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Weather balloons are one kind of high-altitude balloon: small latex envelopes carrying a radiosonde for a 1–2 hour atmospheric profile. &quot;High-altitude balloon&quot; also covers…</description>
+    </item>
+    <item>
+      <title>How do I read today&#x27;s Casey weather, radiation and lightning on the Data Hub?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=119</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=119</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The Data Hub (xDataHub) is Aerostratospheric&#x27;s free live science board. It shows what the Casey, Illinois fixed weather station (KILCASEY47) is measuring right now, alongside…</description>
+    </item>
+    <item>
+      <title>What radiation does Aerostratospheric measure, and what do the numbers mean?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=116</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=116</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Aerostratospheric measures ionizing radiation : the background of cosmic rays and natural radioactivity that is around all of us. A GMC-800 Geiger counter at the Casey, Illinois…</description>
+    </item>
+    <item>
+      <title>What is xStrato2.1? Windows 11 desktop companion for xPlorer</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=102</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=102</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>xStrato2.1 is Aerostratospheric’s Windows 11 desktop companion to the xPlorer Program. It ships on a branded Aerostratospheric USB; plug it in, the program opens, signs into your…</description>
+    </item>
+    <item>
+      <title>How to cite UOGW and xDataHub data (Zenodo DOI and credit lines)</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=101</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=101</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>To cite the Unified Open Global Weather (UOGW) commons formally, use its Zenodo data paper DOI: 10.5281/zenodo.21880000 . When you reuse a specific number, graph, or package from…</description>
+    </item>
+    <item>
+      <title>How to read UOGW anomaly alerts and research screens on xDataHub</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=100</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=100</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The UOGW anomaly alerts on the xDataHub are an automated research screen. Each row is a sampled place that crossed a heat, cold, wind, pressure, or marine wave threshold in the…</description>
+    </item>
+  </channel>
+</rss>

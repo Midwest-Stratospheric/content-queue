@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aerostratospheric STEM, Academy &amp; Ham Radio Feed</title>
+    <link>https://www.aerostratospheric.com/stem.html</link>
+    <description>Aerostratospheric Academy, classroom flights, Girl Scouts badges, amateur radio APRS, and Mission Support Command.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 31 Dec 2026 22:08:08 +0000</lastBuildDate>
+    <atom:link href="https://www.aerostratospheric.com/feeds/stem.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>APRS Flight Tracking and Amateur Radio Telemetry Guide</title>
+      <link>https://www.aerostratospheric.com/aprs-flight-tracking-and-amateur-radio-telemetry-guide.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/aprs-flight-tracking-and-amateur-radio-telemetry-guide.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Authoritative Aerostratospheric guide to tracking high-altitude balloons with VHF APRS: altitude-switched paths, iGates, payload dipole antennas, GPS flight mode, chase stations…</description>
+    </item>
+    <item>
+      <title>Why is an FCC ham radio license required for APRS balloon tracking and space radio?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=244</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=244</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>High-altitude weather balloons and amateur space missions frequently transmit live GPS position and sensor telemetry over APRS (144.390 MHz in North America) or communicate with…</description>
+    </item>
+    <item>
+      <title>How do APRS, LoRa and satellite trackers compare for weather balloon recovery?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=211</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=211</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>No single tracker works everywhere. Radio links depend on range, terrain and receivers, and satellite devices depend on coverage and service plans. That is why many balloon teams…</description>
+    </item>
+    <item>
+      <title>Citizen science weather observations: how volunteers help atmospheric science</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=168</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=168</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Citizen science weather observations are measurements made by volunteers, schools and community groups, often with a home or school weather station, and shared openly so others…</description>
+    </item>
+    <item>
+      <title>Community outreach, volunteering, and ways to take part</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=153</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=153</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Aerostratospheric is an Illinois nonprofit based in Olney, Illinois. We invite educators, ham radio operators, citizen scientists, landowners, and neighbors to take part in open…</description>
+    </item>
+    <item>
+      <title>xPlorer: saved cities, graphs, forecasts, and STEM certificates</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=143</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=143</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>xPlorer is Aerostratospheric&#x27;s free signed-in workspace for cities, graphs, forecasts, models, and STEM learning. It is not the live balloon map. It is a personal data board where…</description>
+    </item>
+    <item>
+      <title>Free STEM labs and the STEM Learning Platform</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=142</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=142</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The Aerostratospheric STEM Learning Platform turns the physics behind near-space ballooning into short hands-on labs. Most of it is free, works in a classroom or at a kitchen…</description>
+    </item>
+    <item>
+      <title>Operation Canis Major, the High Altitude Science Summit, and membership</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=138</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=138</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Operation Canis Major, often called Project Canis, is Aerostratospheric&#x27;s mission objective: to provide open research and data from the stratosphere and atmosphere, unrestricted…</description>
+    </item>
+    <item>
+      <title>How do Aerostratospheric memberships work, and what do members get?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=122</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=122</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>An Aerostratospheric membership is the simplest way to back our open research and near-space data missions. Membership is $20.63 per year or $4.13 per month , and you can join…</description>
+    </item>
+    <item>
+      <title>What is the Kids Near Space Zone? Free STEM games, lessons, and certificates</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=106</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=106</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The Kids Near Space Zone is Aerostratospheric’s free STEM portal for young explorers, families, and teachers. Kids play high-altitude balloon science games, earn coins and badges…</description>
+    </item>
+    <item>
+      <title>Volunteer roles at Aerostratospheric: field teams, tracking, and remote data work</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=105</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=105</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Aerostratospheric recruits volunteers for field teams in Illinois and for remote work anywhere: the Launch Site Team, the Midwest Payload Ground Recovery Team (MPGR) , tracking…</description>
+    </item>
+    <item>
+      <title>Closed-Loop Life Support: How Bioregenerative Systems Recycle Air, Water and Waste</title>
+      <link>https://www.aerostratospheric.com/closed-loop-life-support-how-bioregenerative-systems-recycle-air-wat.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/closed-loop-life-support-how-bioregenerative-systems-recycle-air-wat.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>How bioregenerative life support uses microbes, algae and plants to recycle air, water and waste into food and oxygen for long space missions.</description>
+    </item>
+    <item>
+      <title>Airspace, Navigation, and Flight Instruments: From Pitot Static Systems to ADS B</title>
+      <link>https://www.aerostratospheric.com/airspace-navigation-and-flight-instruments-pitot-static-to-adsb.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/airspace-navigation-and-flight-instruments-pitot-static-to-adsb.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>How pilots measure altitude and airspeed with pitot static instruments, navigate with VOR, ILS, and GNSS RNAV, operate across airspace classes A through G, and broadcast position…</description>
+    </item>
+    <item>
+      <title>xStork Near Space Flight Service</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=xstork-near-space-flights</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=xstork-near-space-flights</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Platform</category>
+      <description>Study how xStork carries guest packages on vertical high altitude balloon flights, how our onboard flight computer system records stratospheric data, and how every flight…</description>
+    </item>
+    <item>
+      <title>xBioNexus and Stratospheric Biology</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=xbionexus-stratospheric-biology</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=xbionexus-stratospheric-biology</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Study xBioNexus, the Aerostratospheric Advanced Environmental Research Base, and the planned non-human biologics research that compares flown samples with ground controls. No…</description>
+    </item>
+    <item>
+      <title>Atmosphere and the Stratosphere</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=stratosphere-foundations</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=stratosphere-foundations</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Understand the vertical ocean of air above your launch site. Learn how pressure drops exponentially, why temperature reverses at the tropopause, and why 100,000 feet is the…</description>
+    </item>
+    <item>
+      <title>Planetary Stability and Earth Systems</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=planetary-stability</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=planetary-stability</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Study how atmospheric, geomagnetic, seismic, and hazard signals interact across our planet. Learn how the Aerostratospheric Planetary Stability Score combines five live open…</description>
+    </item>
+    <item>
+      <title>Payloads, Sensors, and Flight Systems</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=payloads-sensors-systems</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=payloads-sensors-systems</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Build reliable stratospheric payloads that survive extreme cold, vibration, and low pressure. Learn foam airframe design, battery chemistry, X2 Data Logger workflows, and our…</description>
+    </item>
+    <item>
+      <title>Open Science and Citizen Science</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=open-science-citizen-science</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=open-science-citizen-science</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Science belongs to everyone willing to observe carefully and check their work. Practice hypothesis design, reproducible lab notebooks, NASA GLOBE atmospheric reporting, and open…</description>
+    </item>
+    <item>
+      <title>Open Data and the Aerostratospheric Data Hub</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=open-data-hub</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=open-data-hub</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Data</category>
+      <description>We fly science to the edge of space and share every byte. Learn how the Aerostratospheric Data Hub organizes live atmospheric feeds, Unified Open Global Weather (UOGW) snapshots…</description>
+    </item>
+    <item>
+      <title>Near Space, Orbits, and Space Exploration</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=near-space-orbits</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=near-space-orbits</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Understand the true physics separating near space balloon flights from orbital spacecraft. Calculate circular orbital speed, track the International Space Station live, and…</description>
+    </item>
+    <item>
+      <title>Mission Operations, Safety, and Recovery</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=mission-operations-safety</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=mission-operations-safety</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Mission</category>
+      <description>Real aerospace authority is measured by discipline and safety. Master FAA Part 101 uncrewed free balloon rules, helium cylinder handling, flight line checklists, landowner…</description>
+    </item>
+    <item>
+      <title>High Altitude Balloon Flight Mechanics</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=high-altitude-balloon-flight</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=high-altitude-balloon-flight</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Learn the exact physics that take a payload from a launch field to 100,000 feet and back under canopy. Compute gross lift, neck lift, free lift, expected burst altitude, and…</description>
+    </item>
+    <item>
+      <title>Flight Prediction and Weather Modeling</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=flight-prediction-weather</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=flight-prediction-weather</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Data</category>
+      <description>Predict where a balloon will burst and land before you ever open a helium cylinder. Learn how global forecast grids, upper air soundings, and sensitivity runs turn weather data…</description>
+    </item>
+    <item>
+      <title>Cosmic Rays and Atmospheric Radiation</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=cosmic-rays-radiation</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=cosmic-rays-radiation</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Data</category>
+      <description>Measure invisible particles from deep space as your payload climbs through Earth&#x27;s radiation shield. Learn how Geiger Mueller tubes work, why counts peak near 20 km, and how to…</description>
+    </item>
+    <item>
+      <title>Amateur Radio, Telemetry, and Tracking</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=amateur-radio-tracking</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=amateur-radio-tracking</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Track payloads across hundreds of kilometers using tiny milliwatt transmitters. Learn radio horizon geometry, APRS and LoRa telemetry, antenna polarization, and how to get started…</description>
+    </item>
+    <item>
+      <title>Aerostratospheric Prototypes and Platforms</title>
+      <link>https://www.aerostratospheric.com/academy/class.php?class=aerostratospheric-prototypes</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/class.php?class=aerostratospheric-prototypes</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Platform</category>
+      <description>Go inside Aerostratospheric&#x27;s real engineering programs and prototype roadmap. Learn how our stratospheric flight systems, data tools, biological research, and space concepts work…</description>
+    </item>
+    <item>
+      <title>Aerostratospheric Academy | High Altitude Science &amp; Certificates</title>
+      <link>https://www.aerostratospheric.com/academy/</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/academy/</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Free interactive high altitude science, stratospheric flight engineering, payloads, telemetry, open data, and orbital mechanics classes with server-graded quizzes, badges, and…</description>
+    </item>
+    <item>
+      <title>Project Canis (Operation Canis Major): Open Stratospheric Data</title>
+      <link>https://www.aerostratospheric.com/operation-canis-major.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/operation-canis-major.html</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Mission</category>
+      <description>Project Canis, formally Operation Canis Major, is Aerostratospheric’s open-data mission: radiation, lightning, ground weather, balloon flights and non-human biologics research…</description>
+    </item>
+    <item>
+      <title>Current members: sign in with your membership login and activate your Mission Support Command profile</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=232</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=232</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>If you already have an Aerostratospheric Mission Support membership, you do not need a second account or password to join the Aerostratospheric Mission Support Command. You can…</description>
+    </item>
+    <item>
+      <title>How do I share my Mission Support Command rank badge and certificate?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=230</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=230</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Every active Mission Support affiliate in the Aerostratospheric Mission Support Command can share a rank badge and a rank certificate. Each one shows your name, your volunteer…</description>
+    </item>
+    <item>
+      <title>Mission Support Command FAQ: volunteer terms, dues, disclosure and the newsletter</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=227</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=227</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>This FAQ answers the questions people ask most about the Aerostratospheric Mission Support Command. For step by step instructions, use the affiliate how to hub , and read the full…</description>
+    </item>
+    <item>
+      <title>How do Mission Support Affiliates earn and redeem AeroCoin points for profile badges?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=224</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=224</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>Mission Support Affiliates earn points, counted in AeroCoin, the store credit used across Aerostratospheric. Points can be redeemed for AeroCoin store items that show as badges on…</description>
+    </item>
+    <item>
+      <title>How does the Mission Support Command rank system work, from Recruit to Admiral?</title>
+      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=221</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=221</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Knowledge Base</category>
+      <description>The Mission Support Command rank system is a ladder of six unpaid volunteer titles. Most ranks depend on verified recruits, meaning people who registered with your affiliate code…</description>
+    </item>
+    <item>
+      <title>Mission Support Rewards Store | Unlock Profile Frames, Themes &amp; Badges</title>
+      <link>https://www.aerostratospheric.com/affiliate-rewards.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/affiliate-rewards.html</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <category>Mission</category>
+      <description>See the planned rewards for Aerostratospheric Mission Support Affiliates. Earn AeroCoin points through volunteer work and redeem them for profile badges, patches, events, and more…</description>
+    </item>
+    <item>
+      <title>Defense Systems</title>
+      <link>https://www.aerostratospheric.com/aerostratospheric-defense-systems.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/aerostratospheric-defense-systems.html</guid>
+      <pubDate>Wed, 02 Sep 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Aerostratospheric Defense Systems for government and military applications. Stratospheric and tactical platforms including Aerodefener stealth-eye ISR, Aerocombat Hexicopter, and…</description>
+    </item>
+    <item>
+      <title>Kids Near Space Zone | STEM Portal</title>
+      <link>https://www.aerostratospheric.com/MSDS2.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/MSDS2.html</guid>
+      <pubDate>Wed, 02 Sep 2026 13:00:00 +0000</pubDate>
+      <category>Page</category>
+      <description>Interactive kids STEM portal with games, coins, save codes, NASA videos, volunteer opportunities for schools, and AeroBot. Learn stratosphere science with Aerostratospheric.</description>
+    </item>
+  </channel>
+</rss>
