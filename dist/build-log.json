@@ -1,10 +1,12 @@
 {
-  "target_date": "2026-12-31",
-  "generated_utc": "2026-12-31T22:08:08Z",
-  "due_articles": 2,
-  "total_dist_files": 12,
+  "target_date": "2027-01-01",
+  "generated_utc": "2027-01-01T20:35:57Z",
+  "due_articles": 4,
+  "total_dist_files": 16,
   "slugs": [
     "project-bloom-ascent-profile-round-rock-texas",
-    "getting-started-uogw-hugging-face-dataset"
+    "getting-started-uogw-hugging-face-dataset",
+    "casey-illinois-gmc800-fixed-radiation-station",
+    "inside-xbionexus-non-human-biologics-stratosphere"
   ]
 }

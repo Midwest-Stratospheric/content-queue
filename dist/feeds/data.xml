@@ -5,8 +5,16 @@
     <link>https://www.aerostratospheric.com/msds-data-hub.html</link>
     <description>Unified Open Global Weather (UOGW), xDataHub, xPlorer, ground weather, and radiation station records.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:08:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:35:57 +0000</lastBuildDate>
     <atom:link href="https://www.aerostratospheric.com/feeds/data.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How the Casey Illinois GMC-800 Fixed Radiation Station Works</title>
+      <link>https://www.aerostratospheric.com/casey-illinois-gmc800-fixed-radiation-station.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/casey-illinois-gmc800-fixed-radiation-station.html</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+      <category>Open Data &amp; Telemetry</category>
+      <description>Inside our fixed GQ Electronics GMC-800 monitor at 39.2974 N, 87.9818 W and how raw one second CPS memory dumps become hourly open CPM series.</description>
+    </item>
     <item>
       <title>Getting Started with Unified Open Global Weather on Hugging Face</title>
       <link>https://www.aerostratospheric.com/getting-started-uogw-hugging-face-dataset.html</link>
@@ -318,14 +326,6 @@
       <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
       <category>Knowledge Base</category>
       <description>To cite the Unified Open Global Weather (UOGW) commons formally, use its Zenodo data paper DOI: 10.5281/zenodo.21880000 . When you reuse a specific number, graph, or package from…</description>
-    </item>
-    <item>
-      <title>How to read UOGW anomaly alerts and research screens on xDataHub</title>
-      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=100</link>
-      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=100</guid>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Knowledge Base</category>
-      <description>The UOGW anomaly alerts on the xDataHub are an automated research screen. Each row is a sampled place that crossed a heat, cold, wind, pressure, or marine wave threshold in the…</description>
     </item>
   </channel>
 </rss>

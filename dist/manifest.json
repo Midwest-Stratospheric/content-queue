@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "target_date": "2026-12-31",
-  "generated_utc": "2026-12-31T22:08:08Z",
+  "target_date": "2027-01-01",
+  "generated_utc": "2027-01-01T20:35:57Z",
   "articles": [
     {
       "slug": "project-bloom-ascent-profile-round-rock-texas",
@@ -34,6 +34,38 @@
         "doi",
         "atmospheric science"
       ]
+    },
+    {
+      "slug": "casey-illinois-gmc800-fixed-radiation-station",
+      "title": "How the Casey Illinois GMC-800 Fixed Radiation Station Works",
+      "description": "Inside our fixed GQ Electronics GMC-800 monitor at 39.2974 N, 87.9818 W and how raw one second CPS memory dumps become hourly open CPM series.",
+      "hub": "data",
+      "hub_label": "Open Data & Telemetry",
+      "search_cat": "Open Data",
+      "publish_date": "2027-01-01",
+      "tags": [
+        "radiation",
+        "geiger",
+        "gmc-800",
+        "casey illinois",
+        "cosmic rays"
+      ]
+    },
+    {
+      "slug": "inside-xbionexus-non-human-biologics-stratosphere",
+      "title": "Inside xBioNexus Non Human Biologics Research in the Stratosphere",
+      "description": "How Aerostratospheric pairs high altitude balloon flights with laboratory microscopy in southern Illinois to study resilient microscopic organisms.",
+      "hub": "biologics",
+      "hub_label": "xBioNexus & Astrobiology",
+      "search_cat": "Biologics",
+      "publish_date": "2027-01-01",
+      "tags": [
+        "xbionexus",
+        "tardigrades",
+        "rotifers",
+        "astrobiology",
+        "biologics"
+      ]
     }
   ],
   "files": [
@@ -62,52 +94,76 @@
       "bytes": 76570
     },
     {
+      "path": "casey-illinois-gmc800-fixed-radiation-station.html",
+      "type": "article",
+      "sha256": "ccc44478116ab3170d63cc6224117ed2750821bc1a5a847903ffbec355f8c87a",
+      "bytes": 18014
+    },
+    {
+      "path": "images/og/casey-illinois-gmc800-fixed-radiation-station.jpg",
+      "type": "og",
+      "sha256": "ad81b99aa1d5d40620dafd99b40120b13e8aec36b44e1750f9576c505edd0739",
+      "bytes": 99727
+    },
+    {
+      "path": "inside-xbionexus-non-human-biologics-stratosphere.html",
+      "type": "article",
+      "sha256": "5de03fb70f76501f75eaafc587901622f0d716cb209f440af7197205e9fa4de4",
+      "bytes": 18389
+    },
+    {
+      "path": "images/og/inside-xbionexus-non-human-biologics-stratosphere.jpg",
+      "type": "og",
+      "sha256": "b9896baaf9491c4d55c20d40973003a893fda7e05dd7d1a952e57340cbce0911",
+      "bytes": 91414
+    },
+    {
       "path": "feed.xml",
       "type": "feed",
-      "sha256": "41b4e1d9b31aebc22fac52dbb8ddff4adb9f6e7b4267e5289b6e220a660adfbd",
-      "bytes": 38522
+      "sha256": "96ee314d12c49b65b2b2e2ccb6b720b5d91e7a6b147e9c7301dcedb2bd66160f",
+      "bytes": 38460
     },
     {
       "path": "atom.xml",
       "type": "feed",
-      "sha256": "174868c31c23e17af4e167a12182ba4bb7c7d3cf35d2d0fa82043d9298fb9b86",
-      "bytes": 32798
+      "sha256": "ef722736df504ba369322df99343dfdd2811c68f838cde422f980060aec769b1",
+      "bytes": 32711
     },
     {
       "path": "feeds/stratosphere.xml",
       "type": "feed",
-      "sha256": "68c5c4d1c88e04091c8f5fe5c75cc844c405c7efa90e7eb4c0aa4ecbeea7391e",
+      "sha256": "4284bdbc37b68e41e6f545a98b906bec250faaaeb1820794cb774828b24e05f2",
       "bytes": 25952
     },
     {
       "path": "feeds/data.xml",
       "type": "feed",
-      "sha256": "2f2d2b29f1c20cf9308942d422471a577bf063379c538877470d352b921fa0ca",
-      "bytes": 25692
+      "sha256": "d1b223f4b6284568c1e571ff718e9233cbffb9ec24543fb97be6c0e05302fd6c",
+      "bytes": 25688
     },
     {
       "path": "feeds/space.xml",
       "type": "feed",
-      "sha256": "847684f9bbc0bb4198d3b531c0c10d2a6f3b3b8c2814dd5dda04d225f192d969",
+      "sha256": "6c6b1494777eb14531afa19f05478a5b571911706b79d54508d7486bc973869f",
       "bytes": 25632
     },
     {
       "path": "feeds/biologics.xml",
       "type": "feed",
-      "sha256": "4e181126a4e2c4c457277fcba022dcdf41191950e3baeb50c2e2eb8084f5598d",
-      "bytes": 10467
+      "sha256": "43b21033acf2e60a2864a698e95aa1a5886e1146ade40f142d66247906b34b55",
+      "bytes": 11106
     },
     {
       "path": "feeds/stem.xml",
       "type": "feed",
-      "sha256": "1c2f3cef009596055a5af824d8053c94fd550bc36c10a226565eeac9d39a82b9",
+      "sha256": "0b52c45ab6588dc0db1c69ee2091fa97187cf809add2f0d2d3788eba8e158559",
       "bytes": 23465
     },
     {
       "path": "feeds/kb.xml",
       "type": "feed",
-      "sha256": "6adda114f0f4cbced09aa7cf2e516a89dff187c994f2d564d2325e4b87081ab8",
-      "bytes": 25691
+      "sha256": "90c9a6048c1efc9073de4ea2ea5da7f641ba94a0b4aa1fdd20498368d3b66a00",
+      "bytes": 25716
     }
   ]
 }

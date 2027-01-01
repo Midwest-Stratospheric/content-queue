@@ -5,8 +5,24 @@
     <link>https://www.aerostratospheric.com/contact/knowledgebase.php</link>
     <description>Technical field guides, engineering references, and Aerostratospheric Knowledge Base briefings.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:08:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:35:57 +0000</lastBuildDate>
     <atom:link href="https://www.aerostratospheric.com/feeds/kb.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Inside xBioNexus Non Human Biologics Research in the Stratosphere</title>
+      <link>https://www.aerostratospheric.com/inside-xbionexus-non-human-biologics-stratosphere.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/inside-xbionexus-non-human-biologics-stratosphere.html</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+      <category>xBioNexus &amp; Astrobiology</category>
+      <description>How Aerostratospheric pairs high altitude balloon flights with laboratory microscopy in southern Illinois to study resilient microscopic organisms.</description>
+    </item>
+    <item>
+      <title>How the Casey Illinois GMC-800 Fixed Radiation Station Works</title>
+      <link>https://www.aerostratospheric.com/casey-illinois-gmc800-fixed-radiation-station.html</link>
+      <guid isPermaLink="true">https://www.aerostratospheric.com/casey-illinois-gmc800-fixed-radiation-station.html</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+      <category>Open Data &amp; Telemetry</category>
+      <description>Inside our fixed GQ Electronics GMC-800 monitor at 39.2974 N, 87.9818 W and how raw one second CPS memory dumps become hourly open CPM series.</description>
+    </item>
     <item>
       <title>Project Bloom Stratospheric Ascent Profile from Round Rock Texas</title>
       <link>https://www.aerostratospheric.com/project-bloom-ascent-profile-round-rock-texas.html</link>
@@ -310,22 +326,6 @@
       <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
       <category>Knowledge Base</category>
       <description>No single tracker works everywhere. Radio links depend on range, terrain and receivers, and satellite devices depend on coverage and service plans. That is why many balloon teams…</description>
-    </item>
-    <item>
-      <title>How do you set timestamps on weather balloon flight data?</title>
-      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=210</link>
-      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=210</guid>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Knowledge Base</category>
-      <description>Every reading from a balloon flight needs a time. Time links a temperature reading to an altitude, a GPS position to a wind estimate, and a camera frame to a moment in the flight…</description>
-    </item>
-    <item>
-      <title>Is flying a high-altitude balloon legal in the United States?</title>
-      <link>https://www.aerostratospheric.com/contact/knowledgebase.php?article=21</link>
-      <guid isPermaLink="true">https://www.aerostratospheric.com/contact/knowledgebase.php?article=21</guid>
-      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Knowledge Base</category>
-      <description>Yes, when flown under the rules that apply. In the United States, unmanned free balloons are covered by 14 CFR Part 101 . The detailed Subpart D requirements depend mainly on…</description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,22 @@
   <link href="https://www.aerostratospheric.com/"/>
   <link href="https://www.aerostratospheric.com/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://www.aerostratospheric.com/atom.xml</id>
-  <updated>2026-12-31T22:08:08Z</updated>
+  <updated>2027-01-01T20:35:57Z</updated>
   <author><name>Aerostratospheric</name></author>
+  <entry>
+    <title>Inside xBioNexus Non Human Biologics Research in the Stratosphere</title>
+    <link href="https://www.aerostratospheric.com/inside-xbionexus-non-human-biologics-stratosphere.html"/>
+    <id>https://www.aerostratospheric.com/inside-xbionexus-non-human-biologics-stratosphere.html</id>
+    <updated>2027-01-01T13:00:00Z</updated>
+    <summary>How Aerostratospheric pairs high altitude balloon flights with laboratory microscopy in southern Illinois to study resilient microscopic organisms.</summary>
+  </entry>
+  <entry>
+    <title>How the Casey Illinois GMC-800 Fixed Radiation Station Works</title>
+    <link href="https://www.aerostratospheric.com/casey-illinois-gmc800-fixed-radiation-station.html"/>
+    <id>https://www.aerostratospheric.com/casey-illinois-gmc800-fixed-radiation-station.html</id>
+    <updated>2027-01-01T13:00:00Z</updated>
+    <summary>Inside our fixed GQ Electronics GMC-800 monitor at 39.2974 N, 87.9818 W and how raw one second CPS memory dumps become hourly open CPM series.</summary>
+  </entry>
   <entry>
     <title>Project Bloom Stratospheric Ascent Profile from Round Rock Texas</title>
     <link href="https://www.aerostratospheric.com/project-bloom-ascent-profile-round-rock-texas.html"/>
@@ -412,19 +426,5 @@
     <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=194</id>
     <updated>2026-12-30T13:00:00Z</updated>
     <summary>St. Michael is a suborbital rocket ship piloted by a humanoid robot, for the Aerostratospheric Space Program. It is a rockoon: a large helium balloon acts as Stage 1 and lifts the…</summary>
-  </entry>
-  <entry>
-    <title>What is a rockoon? How two-stage balloon-to-rocket launches work toward the Kármán line</title>
-    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=193"/>
-    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=193</id>
-    <updated>2026-12-30T13:00:00Z</updated>
-    <summary>A rockoon is a rocket that is carried up by a balloon before it is fired. The name joins &quot;rocket&quot; and &quot;balloon&quot;. The balloon lifts the rocket above most of the atmosphere before…</summary>
-  </entry>
-  <entry>
-    <title>MeshCore RF line-of-sight: how elevation and high-altitude relays extend 915 MHz LoRa range</title>
-    <link href="https://www.aerostratospheric.com/contact/knowledgebase.php?article=192"/>
-    <id>https://www.aerostratospheric.com/contact/knowledgebase.php?article=192</id>
-    <updated>2026-12-30T13:00:00Z</updated>
-    <summary>MeshCore line-of-sight is the main factor behind 915 MHz LoRa range. These signals travel mostly in straight lines, so a repeater that sits higher, above trees, buildings and the…</summary>
   </entry>
 </feed>
